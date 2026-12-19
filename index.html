@@ -7,7 +7,7 @@
 <title>اليوم العالمي للغة العربية | معرض توعوي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fontlibrary.org//face/layla-thuluth" rel="stylesheet" type="text/css">
+<link href="https://fontlibrary.org/face/layla-thuluth" rel="stylesheet" type="text/css">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Diwani+Letter&family=Gulzar&family=Katibeh&family=Reem+Kufi:wght@400;500;600;700&family=Rakkas&display=swap" rel="stylesheet">
 <style>
 :root{--espresso:#38231e;--brown:#56372d;--cocoa:#765344;--sand:#e8d8c1;--cream:#f7f0e5;--ivory:#fffaf1;--gold:#c6a36b;--gold2:#ead4a7;--rose:#b9827f;--ink:#382820;--muted:#806d60}
@@ -17,7 +17,7 @@ a{color:inherit;text-decoration:none}.shell{max-width:1120px;margin:auto;padding
 .hero{position:relative;isolation:isolate;min-height:680px;display:flex;align-items:center;text-align:center;color:var(--ivory);background:radial-gradient(ellipse at 50% 20%,#795744 0,#51352b 42%,#30201c 100%);overflow:hidden;border-bottom:5px solid var(--gold)}
 .hero:before,.hero:after{content:"";position:absolute;inset:22px;border:1px solid rgba(224,195,140,.45);pointer-events:none}
 .hero:after{inset:32px;border:1px solid rgba(224,195,140,.18)}
-.ornament{position:absolute;z-index:0;color:rgba(235,211,174,.19);font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important;font-weight:400;line-height:1;pointer-events:none;user-select:none;text-shadow:0 2px 12px rgba(15,8,5,.12)}
+.ornament{position:absolute;z-index:0;color:rgba(235,211,174,.19);font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;font-weight:400;line-height:1;pointer-events:none;user-select:none;text-shadow:0 2px 12px rgba(15,8,5,.12)}
 .ornament.one{font-size:clamp(42px,7vw,82px)}
 .ornament.two{font-size:clamp(42px,7vw,82px)}
 .ornament:nth-of-type(3){top:12%;right:12%;transform:rotate(-10deg)}
@@ -130,9 +130,9 @@ header,nav,main,footer{position:relative;z-index:1}
 @media(max-width:600px){.arabic-wall{grid-template-columns:repeat(3,1fr);grid-auto-rows:19vh;opacity:.16}.arabic-wall span{font-size:5.5rem}}
 \n
 /* Authentic Thuluth face and gentle page-wide writing animation */
-.hero h1,.hero-mark,.ornament,.card:after,footer .big{font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important}
+.hero h1,.hero-mark,.ornament,.card:after,footer .big{font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important}
 .living-calligraphy{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;opacity:.24;mix-blend-mode:multiply}
-.living-calligraphy span{position:absolute;white-space:nowrap;font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important;font-size:clamp(4.2rem,10vw,8.5rem);font-weight:700;color:#80572f;line-height:1.5;direction:rtl;text-shadow:0 2px 1px rgba(72,43,20,.18),0 0 14px rgba(155,116,72,.12);clip-path:inset(0 100% 0 0);animation:thuluthWrite 42s ease-in-out infinite}
+.living-calligraphy span{position:absolute;white-space:nowrap;font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;font-size:clamp(4.2rem,10vw,8.5rem);font-weight:700;color:#80572f;line-height:1.5;direction:rtl;text-shadow:0 2px 1px rgba(72,43,20,.18),0 0 14px rgba(155,116,72,.12);clip-path:inset(0 100% 0 0);animation:thuluthWrite 42s ease-in-out infinite}
 .living-calligraphy span:nth-child(1){left:5%;top:4%;animation-delay:0.0s}
 .living-calligraphy span:nth-child(2){left:32%;top:13%;animation-delay:1.5s}
 .living-calligraphy span:nth-child(3){left:68%;top:5%;animation-delay:3.0s}
@@ -166,6 +166,15 @@ header,nav,main,footer{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.living-calligraphy span{animation:none;clip-path:none;opacity:.25}}
 
 .similar-layout{padding-top:12px}.similar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.similar-tile{min-width:0;background:#fffaf1;border:1px solid #dfc9a7;border-radius:13px;padding:9px 12px;text-align:center;box-shadow:0 3px 10px #51372a0a}.similar-label{display:block;color:#92704e;font-family:"Reem Kufi",sans-serif;font-size:.78rem;margin-bottom:1px}.similar-tile .big-letters{font-size:clamp(2rem,5vw,3rem);letter-spacing:3px;line-height:1.35}.similar-layout .lead{margin-bottom:8px}@media(max-width:420px){.similar-grid{gap:8px}.similar-tile{padding:8px 5px}.similar-tile .big-letters{font-size:2rem;letter-spacing:1px}}
+
+/* Prioritize the exact family name published by Font Library on mobile browsers */
+@media(max-width:700px){
+  .hero h1,.hero-mark,.ornament,.card:after,footer .big,.living-calligraphy span{
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter","Aref Ruqaa",serif!important;
+    font-weight:400;
+  }
+}
+
 </style>
 </head>
 <body>
