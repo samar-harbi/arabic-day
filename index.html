@@ -201,6 +201,45 @@ header,nav,main,footer{position:relative;z-index:1}
   .font-sample.thuluth b{font-size:2rem;line-height:2.1;padding:10px 4px 14px}
 }
 
+
+/* Mobile presentation aligned with the laptop's Thuluth identity */
+@media(max-width:700px){
+  .hero{min-height:650px}
+  .hero-inner{padding:82px 18px 58px}
+  .hero h1{
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+    font-size:clamp(2.9rem,10.5vw,4.4rem);
+    line-height:1.5;
+    max-width:100%;
+    margin:18px auto 22px;
+    padding:0 4px 10px;
+    overflow:visible;
+  }
+  .hero-mark,.ornament,.card:after,footer .big,
+  .living-calligraphy span{
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+    font-weight:400!important;
+  }
+  .ornament{font-size:clamp(2.8rem,10vw,4.4rem)!important}
+  .living-calligraphy{opacity:.19}
+  .living-calligraphy span{
+    font-size:clamp(3.2rem,12vw,5.2rem);
+    line-height:1.9;
+    max-width:calc(100vw - 24px);
+  }
+  .font-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .font-sample{min-width:0;min-height:132px;padding:12px 7px;overflow:visible}
+  .font-sample b{font-size:clamp(1.15rem,5.2vw,1.7rem)}
+  .font-sample.thuluth{min-height:150px;padding:17px 8px 20px}
+  .font-sample.thuluth b{
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+    font-size:clamp(1.55rem,6.2vw,2.05rem);
+    line-height:2.05;
+    padding:9px 3px 13px;
+  }
+  .font-sample.persian b{font-size:clamp(1.45rem,5.8vw,1.95rem)}
+}
+
 </style>
 </head>
 <body>
