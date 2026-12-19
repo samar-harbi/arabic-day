@@ -178,6 +178,29 @@ header,nav,main,footer{position:relative;z-index:1}
   }
 }
 
+
+/* Keep the Thuluth sample's tall ascenders and descenders fully visible */
+.font-sample.thuluth{
+  min-height:160px;
+  padding:20px 14px 24px;
+  overflow:visible;
+}
+.font-sample.thuluth b{
+  display:block;
+  font-family:"LaylaThuluthRegular",serif!important;
+  font-style:normal;
+  font-weight:400!important;
+  font-size:2.15rem;
+  line-height:2.05;
+  padding:8px 4px 12px;
+  overflow:visible;
+  white-space:normal;
+}
+@media(max-width:700px){
+  .font-sample.thuluth{min-height:168px;padding:20px 12px 26px}
+  .font-sample.thuluth b{font-size:2rem;line-height:2.1;padding:10px 4px 14px}
+}
+
 </style>
 </head>
 <body>
