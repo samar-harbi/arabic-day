@@ -21,15 +21,15 @@ a{color:inherit;text-decoration:none}.shell{max-width:1120px;margin:auto;padding
 .ornament.two{font-size:clamp(170px,30vw,360px);bottom:-95px;left:-15px;transform:rotate(9deg)}
 .hero-inner{position:relative;z-index:2;width:100%;padding:100px 20px 75px}
 .kicker{font-family:"Reem Kufi",sans-serif;color:var(--gold2);letter-spacing:2px;font-size:.9rem}
-.hero h1{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;font-weight:400;font-size:clamp(3.8rem,10vw,7.6rem);line-height:1.22;margin:16px 0 5px;text-shadow:0 8px 30px #1c100d}
+.hero h1{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;font-weight:400;font-size:clamp(3.8rem,10vw,7.6rem);line-height:1.22;margin:16px 0 22px;text-shadow:0 8px 30px #1c100d}
 .hero .subtitle{font-family:"Aref Ruqaa","Amiri",serif;font-size:clamp(1.35rem,3vw,2.15rem);color:#f0dfc4;margin:8px auto 28px;max-width:850px}
 .hero .intro{max-width:700px;margin:0 auto 32px;color:#f4e9da;font-size:1.08rem;line-height:2}
-.hero-mark{display:flex;justify-content:center;gap:12px;align-items:center;color:var(--gold2);font-family:"Amiri",serif;font-size:2rem;margin:22px 0}
+.hero-mark{display:flex;justify-content:center;gap:12px;align-items:center;color:var(--gold2);font-family:"Amiri",serif;font-size:2rem;margin:34px 0 22px}
 .hero-mark:before,.hero-mark:after{content:"";height:1px;width:min(18vw,120px);background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 .cta{display:inline-block;padding:12px 27px;border:1px solid var(--gold);border-radius:40px;color:#fff5e6;background:rgba(255,255,255,.06);transition:.35s;font-family:"Reem Kufi",sans-serif}
 .cta:hover{background:var(--gold);color:var(--espresso);transform:translateY(-3px);box-shadow:0 10px 30px #1b100c66}
 .identity{margin-top:38px;display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;color:#e6d2b5;font-size:.92rem}
-.identity b{color:#fff4e2;font-weight:700}.identity .signature{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;font-size:2em;font-weight:400;color:#f4dfb8;display:inline-block;line-height:1.45}
+.identity b{color:#fff4e2;font-weight:700}.identity .signature{font-family:inherit!important;font-size:1em;font-weight:700;color:inherit;display:inline;line-height:inherit}
 nav{position:sticky;top:0;z-index:20;background:rgba(255,250,241,.94);backdrop-filter:blur(14px);border-bottom:1px solid #d8c5a7;box-shadow:0 4px 18px #49302512}
 .navinner{max-width:1120px;margin:auto;display:flex;align-items:center;gap:8px;padding:10px 18px;overflow:auto;scrollbar-width:none}
 .navinner a{white-space:nowrap;padding:8px 13px;border-radius:30px;font-size:.88rem;color:var(--brown);transition:.25s}
@@ -39,7 +39,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(255,250,241,.94);backdrop-f
 .eyebrow{font-family:"Reem Kufi",sans-serif;color:var(--rose);font-size:.85rem}
 .section h2{font-family:"Aref Ruqaa","Amiri",serif;color:var(--brown);font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700;margin:7px 0}
 .section-head p{color:var(--muted);max-width:700px;margin:0 auto;line-height:2}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.cards>.card{align-self:start}
 .card{position:relative;background:linear-gradient(145deg,#fffaf2,#f0e3d1);border:1px solid #ddc8a8;border-radius:22px;padding:26px;overflow:hidden;box-shadow:0 12px 34px #51372a0c;transition:transform .45s,box-shadow .45s}
 .card:hover{transform:translateY(-7px);box-shadow:0 20px 42px #51372a1c}
 .card:after{content:attr(data-letter);position:absolute;left:10px;bottom:-36px;font-family:"Katibeh","Amiri",serif;font-size:150px;color:#b68e5d12;line-height:1;pointer-events:none}
@@ -61,7 +61,7 @@ footer .big{font-family:"Katibeh","Amiri",serif;font-size:3.1rem;color:#d9bd8b}
 footer p{margin:6px 0;line-height:2}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
 @media(max-width:700px){.hero{min-height:630px}.hero-inner{padding:85px 26px 65px}.cards{grid-template-columns:1fr}.section{padding:62px 0}.card{padding:22px}.identity{font-size:.84rem;gap:7px 15px}.navinner{padding:8px 10px}.story{grid-column:auto}}
-@media(max-width:700px){.hero h1{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;font-size:clamp(3.1rem,12vw,5rem);line-height:1.3}.identity .signature{font-size:1.8em}}\n@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:700px){.hero h1{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;font-size:clamp(3.1rem,12vw,5rem);line-height:1.3}.identity .signature{font-size:1em}}\n@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 
 details.card{cursor:pointer}
 details.card>summary{list-style:none;display:block;outline:none}
@@ -74,11 +74,11 @@ details.card[open]>summary:after{content:"−"}
 .detail p{line-height:2.05}
 .detail .lead{font-size:1.04rem;color:#4d382c}
 .story .detail .lead{color:#f5e8d7}
-.story-photo{display:block;width:min(100%,240px);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;margin:0 auto 12px;border:3px solid #e2cfb2}.story-person,.letter-group,.spelling-example{background:#fffaf1;border:1px solid #e2cfb2;border-radius:15px;padding:15px 17px;margin:13px 0;color:var(--ink)}
+.story-photo{display:block;width:min(100%,240px);height:240px;aspect-ratio:1/1;object-fit:cover;border-radius:14px;margin:0 auto 12px;border:3px solid #e2cfb2}.story-person,.letter-group,.spelling-example{background:#fffaf1;border:1px solid #e2cfb2;border-radius:15px;padding:15px 17px;margin:13px 0;color:var(--ink)}
 .story-person h4,.letter-group h4,.spelling-example h4{font-family:"Aref Ruqaa","Amiri",serif;color:var(--brown);font-size:1.3rem;margin:0 0 5px}
 .story-person p,.letter-group p,.spelling-example p{margin:5px 0}
 .source-note{font-size:.83rem;color:var(--muted)}
-.story .story-person{background:#fff8ed;color:var(--ink)}
+.story .story-person{background:#fff8ed;color:var(--ink)}.story .story-person p,.story .story-person h4,.story .story-person .source-note{color:var(--ink)!important}
 .note-inline{background:#eadbc7;border-right:3px solid var(--gold);border-radius:10px;padding:12px 15px;margin-top:16px;color:#604b3e}
 .big-letters{font-family:"Katibeh","Amiri",serif;font-size:clamp(2.5rem,8vw,4.2rem);letter-spacing:9px;color:#a47a48;line-height:1.5}
 .sound-example{display:flex;align-items:center;gap:16px;background:#fffaf1;border:1px solid #e2cfb2;border-radius:15px;padding:14px;margin:12px 0;line-height:2}
@@ -153,7 +153,7 @@ header,nav,main,footer{position:relative;z-index:1}
       <div class="detail">
         <p class="lead">تجارب ملهمة لأشخاص تحدثوا عن عسر القراءة، وحوّلوا تجربتهم إلى كتابة أو توعية ومساندة للآخرين.</p>
         <div class="story-person"><img class="story-photo" src="https://mbahareth.pub.sa/photography/smiling-saudi-shemagh-portrait-04-original.jpg" alt="محمد باحارث" loading="lazy"><h4>محمد باحارث – السعودية</h4><p>كاتب ومتحدث سعودي في TEDxJeddah، شارك تجربته الشخصية مع الدسلكسيا في محاضرته «ماذا لو لم يكن لدينا دسلكسيا؟». تحدّث عن اختلاف طريقة تعلّمه، وكيف يمكن النظر إلى الدسلكسيا من زاوية مختلفة، لا باعتبارها نهاية للطموح. وتُظهر مشاركته أهمية الوعي باختلافات التعلّم وتوفير بيئات أكثر تفهّمًا ودعمًا.</p><p class="source-note"><a href="https://www.youtube.com/watch?v=TDlrSyJ8nLE" target="_blank" rel="noopener">شاهدي محاضرته في TEDxJeddah: What if we don’t have Dyslexia؟</a></p></div>
-        <div class="story-person"><h4>فداء العليوات – البحرين</h4><p>شاركت تجربتها مع عسر القراءة في كتاب «حياتي بلا حروف.. أنا والدسلكسيا»، فحوّلت تجربتها الشخصية إلى مادة للحديث والتوعية.</p><p class="source-note">للعرض: صورة غلاف الكتاب أو لقاء صحفي معها، مع الإحالة إلى المصدر الأصلي.</p></div>
+        <div class="story-person"><img class="story-photo" src="https://img-a.alayam.com/aymnews/upload/net/INAF_20180707014316259.jpg?404=d&height=946&mode=crop%3F404%3Dd&scale=both&width=1446" alt="فداء العليوات" loading="lazy"><h4>فداء العليوات – البحرين</h4><p>شاركت تجربتها مع عسر القراءة في كتاب «حياتي بلا حروف.. أنا والدسلكسيا»، فحوّلت تجربتها الشخصية إلى مادة للحديث والتوعية.</p><p class="source-note">للعرض: صورة غلاف الكتاب أو لقاء صحفي معها، مع الإحالة إلى المصدر الأصلي.</p></div>
         <p class="note-inline">نحرص على نقل ما صرّح به أصحاب التجارب فقط، ولا ننسب إليهم تفاصيل عن الدراسة أو المعلمين دون مصدر موثوق.</p>
       </div>
     </details>
@@ -162,16 +162,10 @@ header,nav,main,footer{position:relative;z-index:1}
       <summary><span class="card-top"><span class="num">٢</span><span><h3>حين تتشابه الحروف</h3><span class="summary-hint">اضغطي لمشاهدة مجموعات الحروف المتشابهة</span></span></span></summary>
       <div class="detail">
         <p class="lead">في العربية تتشابه حروف في شكلها العام، ويكون الفرق أحيانًا في عدد النقاط أو موضعها. وقد يلتبس التمييز بينها على بعض المتعلمين؛ لذلك نعرض كل مجموعة معًا ونلفت النظر إلى موضع الاختلاف.</p>
-        <div class="letter-group"><h4>مجموعة الباء والتاء والثاء والنون والياء</h4><div class="big-letters">ب ت ث ن ي</div><p>تتشابه في شكلها الأساسي، ويظهر الفرق في عدد النقاط ومكانها.</p></div>
-        <div class="letter-group"><h4>مجموعة الجيم والحاء والخاء</h4><div class="big-letters">ج ح خ</div><p>الشكل الأساسي متقارب، والتمييز يكون بوجود النقطة أو غيابها وموقعها.</p></div>
-        <div class="letter-group"><h4>مجموعة الدال والذال</h4><div class="big-letters">د ذ</div><p>الفرق بينهما نقطة الذال.</p></div>
-        <div class="letter-group"><h4>مجموعة الراء والزاي</h4><div class="big-letters">ر ز</div><p>الفرق بينهما نقطة الزاي.</p></div>
-        <div class="letter-group"><h4>مجموعة السين والشين</h4><div class="big-letters">س ش</div><p>الشين تتميز بثلاث نقاط فوقها، بينما السين بلا نقاط.</p></div>
-        <div class="letter-group"><h4>مجموعة الصاد والضاد</h4><div class="big-letters">ص ض</div><p>الضاد تتميز بنقطة فوق الحرف، والصاد بلا نقطة.</p></div>
-        <div class="letter-group"><h4>مجموعة الطاء والظاء</h4><div class="big-letters">ط ظ</div><p>الظاء تتميز بنقطة فوقها، والطاء بلا نقطة.</p></div>
-        <div class="letter-group"><h4>مجموعة العين والغين</h4><div class="big-letters">ع غ</div><p>الغين تتميز بنقطة فوقها، والعين بلا نقطة.</p></div>
-        <div class="letter-group"><h4>مجموعة الفاء والقاف</h4><div class="big-letters">ف ق</div><p>يتقارب شكل الحرفين، ويختلفان في عدد النقاط وموضعها بحسب شكل الكتابة.</p></div>
-        <p class="note-inline">فكرة تعليمية: نُبرز النقاط بلون مختلف، ونقدّم لكل حرف «قصة شكل» قصيرة: أين تقع النقطة؟ وكم عددها؟ ثم تطابق الطالبة الحرف بصورته.</p>
+        <div class="letter-group"><h4>حروف تتشابه في الشكل</h4><div class="big-letters">ب ت ث</div><p>لاحظي عدد النقاط ومكانها.</p></div>
+        <div class="letter-group"><h4>حروف تختلف بالنقطة</h4><div class="big-letters">ج ح خ</div><p>النقطة تميّز الحرف.</p></div>
+        <div class="letter-group"><h4>أمثلة أخرى</h4><div class="big-letters">د ذ　 ر ز　 س ش</div><p>قارني شكل الحرف وموقع النقطة.</p></div>
+        <div class="letter-group"><h4>تذكّري</h4><div class="big-letters">ص ض　 ط ظ　 ع غ</div><p>انتبهي إلى النقطة: وجودها أو غيابها يغيّر الحرف.</p></div>
       </div>
     </details>
 
