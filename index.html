@@ -370,6 +370,25 @@ footer .big{
   94%, 100% { clip-path: inset(0 0 0 0); opacity: 0; transform: translateY(-12px); }
 }
 
+
+/* Match the laptop hero lettering on mobile: same desktop font stack.
+   Earlier mobile rules forced LaylaThuluth and caused a different appearance. */
+@media (max-width:700px){
+  .hero h1{
+    font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;
+    font-weight:400!important;font-style:normal!important;
+    white-space:nowrap!important;width:100%!important;max-width:100%!important;
+    font-size:clamp(1.45rem,6.9vw,2.8rem)!important;
+    line-height:1.8!important;letter-spacing:0!important;
+    margin:18px auto 22px!important;padding:0 2px 8px!important;
+    overflow:visible!important;text-shadow:0 8px 30px #1c100d!important;
+  }
+  .hero-mark{
+    font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;
+    font-weight:400!important;
+  }
+}
+
 </style>
 </head>
 <body>
