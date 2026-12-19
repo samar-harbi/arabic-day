@@ -504,6 +504,39 @@ footer .big,
   .hero .hero-mark{font-size:clamp(2rem,7vw,2.55rem)!important;line-height:2!important}
 }
 
+
+/* Final mobile/desktop parity: use the Diwani face shown in the laptop reference */
+.hero h1,
+.hero .hero-mark,
+footer .big,
+.ornament,
+.living-calligraphy span {
+  font-family: "UKIJ Diwani Tom", serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  font-synthesis: none;
+}
+@media (max-width: 700px) {
+  .hero h1 {
+    font-family: "UKIJ Diwani Tom", serif !important;
+    font-size: clamp(1.35rem, 6.1vw, 2.45rem) !important;
+    line-height: 1.8 !important;
+    white-space: nowrap !important;
+    width: 100% !important;
+    padding: 0 2px 8px !important;
+    margin: 16px auto 20px !important;
+  }
+  .hero .hero-mark,
+  footer .big {
+    font-family: "UKIJ Diwani Tom", serif !important;
+    font-size: clamp(1.9rem, 7vw, 2.65rem) !important;
+    line-height: 1.9 !important;
+  }
+  .living-calligraphy { opacity: .10 !important; }
+  .living-calligraphy span:nth-child(n+5) { display: none !important; }
+  .hero .ornament:nth-of-type(n+7) { display: none !important; }
+}
+
 </style>
 </head>
 <body>
