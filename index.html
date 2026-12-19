@@ -133,7 +133,7 @@ header,nav,main,footer{position:relative;z-index:1}
 /* Authentic Thuluth face and gentle page-wide writing animation */
 .hero h1,.hero-mark,.ornament,.card:after,footer .big{font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important}
 .living-calligraphy{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;opacity:.24;mix-blend-mode:multiply}
-.living-calligraphy span{position:absolute;white-space:nowrap;font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;font-size:clamp(4.2rem,10vw,8.5rem);font-weight:700;color:#80572f;line-height:1.5;direction:rtl;text-shadow:0 2px 1px rgba(72,43,20,.18),0 0 14px rgba(155,116,72,.12);clip-path:inset(0 100% 0 0);animation:thuluthWrite 42s ease-in-out infinite}
+.living-calligraphy span{position:absolute;white-space:nowrap;display:block;overflow:visible;max-width:calc(100vw - 28px);font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;font-size:clamp(4.2rem,10vw,8.5rem);font-weight:400;color:#80572f;line-height:1.8;padding:0 .12em;direction:rtl;text-shadow:0 2px 1px rgba(72,43,20,.18),0 0 14px rgba(155,116,72,.12);clip-path:none;animation:thuluthWrite 42s ease-in-out infinite}
 .living-calligraphy span:nth-child(1){left:5%;top:4%;animation-delay:0.0s}
 .living-calligraphy span:nth-child(2){left:32%;top:13%;animation-delay:1.5s}
 .living-calligraphy span:nth-child(3){left:68%;top:5%;animation-delay:3.0s}
@@ -162,7 +162,7 @@ header,nav,main,footer{position:relative;z-index:1}
 .living-calligraphy span:nth-child(26){left:35%;top:15%;animation-delay:37.5s}
 .living-calligraphy span:nth-child(27){left:64%;top:96%;animation-delay:39.0s}
 .living-calligraphy span:nth-child(28){left:94%;top:9%;animation-delay:40.5s}
-@keyframes thuluthWrite{0%,3%{clip-path:inset(0 100% 0 0);opacity:0;transform:translateX(10px)}7%,12%{clip-path:inset(0 0 0 0);opacity:1;transform:translateX(0)}16%,100%{clip-path:inset(0 0 0 100%);opacity:0;transform:translateX(-10px)}}
+@keyframes thuluthWrite{0%,100%{clip-path:none;opacity:.18}15%,75%{clip-path:none;opacity:.32}}
 .hero,nav,main,footer{position:relative;z-index:4}
 @media(prefers-reduced-motion:reduce){.living-calligraphy span{animation:none;clip-path:none;opacity:.25}}
 
