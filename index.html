@@ -310,6 +310,23 @@ footer .big{
   .living-calligraphy span{animation:none;clip-path:none;opacity:.16}
 }
 
+
+/* Final mobile headline correction: preserve one-line Thuluth title */
+@media (max-width:700px){
+  .hero h1{
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+    white-space:nowrap!important;
+    width:100%;
+    max-width:100%;
+    font-size:clamp(1.55rem,7.25vw,2.85rem)!important;
+    line-height:2.05!important;
+    letter-spacing:-.035em;
+    margin:14px auto 20px!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+}
+
 </style>
 </head>
 <body>
