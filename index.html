@@ -264,10 +264,56 @@ footer .big{
   }
 }
 
+
+/* Refined background calligraphy: fewer complete Arabic words, revealed right-to-left */
+.hero .ornament:nth-of-type(n+6){display:none}
+.hero .ornament{animation:ornamentFloat 13s ease-in-out infinite alternate}
+@keyframes ornamentFloat{from{translate:0 -5px;rotate:-3deg}to{translate:0 9px;rotate:3deg}}
+.living-calligraphy{opacity:.17;mix-blend-mode:normal}
+.living-calligraphy span{
+  position:absolute;display:block;width:max-content;max-width:calc(100vw - 32px);
+  white-space:nowrap;overflow:visible;padding:.08em .18em .22em;
+  font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+  font-size:clamp(3.2rem,8vw,6.4rem);line-height:1.9;font-weight:400;
+  color:#b99568;text-shadow:0 1px 5px rgba(35,20,12,.08);
+  clip-path:inset(0 0 0 100%);opacity:0;
+  animation:arabicHandwrite 22s ease-in-out infinite;
+}
+.living-calligraphy span:nth-child(1){right:5%;top:5%;animation-delay:0s}
+.living-calligraphy span:nth-child(2){left:8%;top:21%;animation-delay:2.7s}
+.living-calligraphy span:nth-child(3){right:18%;top:39%;animation-delay:5.4s}
+.living-calligraphy span:nth-child(4){left:6%;top:57%;animation-delay:8.1s}
+.living-calligraphy span:nth-child(5){right:4%;top:75%;animation-delay:10.8s}
+.living-calligraphy span:nth-child(6){left:37%;top:10%;animation-delay:13.5s}
+.living-calligraphy span:nth-child(7){right:32%;top:53%;animation-delay:16.2s}
+.living-calligraphy span:nth-child(8){left:28%;top:84%;animation-delay:18.9s}
+@keyframes arabicHandwrite{
+  0%{clip-path:inset(0 0 0 100%);opacity:0;transform:translateY(8px)}
+  8%{opacity:.24}
+  34%{clip-path:inset(0 0 0 0);opacity:.24;transform:translateY(0)}
+  72%{clip-path:inset(0 0 0 0);opacity:.17;transform:translateY(-9px)}
+  92%,100%{clip-path:inset(0 0 0 0);opacity:0;transform:translateY(-14px)}
+}
+.hero h1,footer .big{
+  font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;
+  font-weight:400!important;font-style:normal;
+}
+@media(max-width:700px){
+  .hero .ornament{font-size:clamp(2.4rem,8vw,3.8rem)!important}
+  .living-calligraphy{opacity:.13}
+  .living-calligraphy span{font-size:clamp(2.8rem,9vw,4.4rem);line-height:2}
+  .hero h1{font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important;line-height:1.5}
+  footer .big{font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero .ornament{animation:none}
+  .living-calligraphy span{animation:none;clip-path:none;opacity:.16}
+}
+
 </style>
 </head>
 <body>
-<div class="living-calligraphy" aria-hidden="true"><span>ا</span><span>ب</span><span>ت</span><span>ث</span><span>ج</span><span>ح</span><span>خ</span><span>د</span><span>ذ</span><span>ر</span><span>ز</span><span>س</span><span>ش</span><span>ص</span><span>ض</span><span>ط</span><span>ظ</span><span>ع</span><span>غ</span><span>ف</span><span>ق</span><span>ك</span><span>ل</span><span>م</span><span>ن</span><span>ه</span><span>و</span><span>ي</span></div>
+<div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>لغة تجمعنا</span><span>إبداع وبيان</span><span>حروف عربية</span></div>
 <header class="hero">
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
   <div class="hero-inner">
