@@ -11,7 +11,7 @@
 <style>
 :root{--espresso:#38231e;--brown:#56372d;--cocoa:#765344;--sand:#e8d8c1;--cream:#f7f0e5;--ivory:#fffaf1;--gold:#c6a36b;--gold2:#ead4a7;--rose:#b9827f;--ink:#382820;--muted:#806d60}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Naskh Arabic",serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.17;background-image:radial-gradient(circle at 15% 20%,transparent 0 42px,#b38d5b 43px 44px,transparent 45px),radial-gradient(circle at 85% 72%,transparent 0 60px,#b38d5b 61px 62px,transparent 63px),repeating-linear-gradient(45deg,transparent 0 22px,rgba(159,119,76,.12) 23px 24px,transparent 25px 46px)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.13;background-image:radial-gradient(circle at 15% 20%,transparent 0 42px,#b38d5b 43px 44px,transparent 45px),radial-gradient(circle at 85% 72%,transparent 0 60px,#b38d5b 61px 62px,transparent 63px),repeating-linear-gradient(45deg,transparent 0 22px,rgba(159,119,76,.12) 23px 24px,transparent 25px 46px)}
 a{color:inherit;text-decoration:none}.shell{max-width:1120px;margin:auto;padding:0 22px}
 .hero{position:relative;isolation:isolate;min-height:680px;display:flex;align-items:center;text-align:center;color:var(--ivory);background:radial-gradient(ellipse at 50% 20%,#795744 0,#51352b 42%,#30201c 100%);overflow:hidden;border-bottom:5px solid var(--gold)}
 .hero:before,.hero:after{content:"";position:absolute;inset:22px;border:1px solid rgba(224,195,140,.45);pointer-events:none}
@@ -107,7 +107,16 @@ details.card[open]>summary:after{content:"−"}
 .font-sample.ornamental b{font-family:"Diwani Letter","Amiri",serif;font-size:2rem;text-shadow:1px 1px #d9bd8b}
 @media(max-width:700px){.font-gallery{grid-template-columns:1fr}.sound-example{align-items:flex-start}.big-letters{letter-spacing:5px}}
 
-</style>
+
+.arabic-wall{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:24vh;align-items:center;justify-items:center;opacity:.20}
+.arabic-wall span{font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif;font-size:clamp(5rem,13vw,11rem);line-height:1;color:#9c7449;text-shadow:1px 1px #ead5b1;transform:rotate(var(--turn,0deg));animation:letterDrift 12s ease-in-out infinite alternate}
+.arabic-wall span:nth-child(3n){font-family:"Aref Ruqaa","Amiri",serif;color:#a66f70;--turn:9deg}
+.arabic-wall span:nth-child(3n + 1){--turn:-8deg}
+.arabic-wall span:nth-child(2n){animation-delay:-5s}
+header,nav,main,footer{position:relative;z-index:1}
+@keyframes letterDrift{from{translate:0 -5px;rotate:-3deg}to{translate:0 8px;rotate:4deg}}
+@media(max-width:600px){.arabic-wall{grid-template-columns:repeat(3,1fr);grid-auto-rows:19vh;opacity:.16}.arabic-wall span{font-size:5.5rem}}
+\n</style>
 </head>
 <body>
 <header class="hero">
