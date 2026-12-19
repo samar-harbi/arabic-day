@@ -621,6 +621,48 @@ footer .big,
  .hero .hero-mark{font-family:"Diwani Letter","UKIJ Diwani Tom","Aref Ruqaa",serif!important}
 }
 
+
+/* Load a real ornate Diwani webfont (not a system fallback) */
+@font-face{
+  font-family:"DiwaniJaliWeb";
+  src:url("https://rtlfonts.com/fonts/diwani/Diwani_rtlfonts.com.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+.hero h1,
+.hero .hero-mark,
+footer .big,
+.ornament,
+.living-calligraphy span{
+  font-family:"DiwaniJaliWeb","UKIJ Diwani Tom",serif!important;
+  font-style:normal!important;
+  font-weight:400!important;
+  font-synthesis:none!important;
+}
+.hero h1{
+  font-size:clamp(3.2rem,9vw,6.8rem)!important;
+  line-height:1.6!important;
+  letter-spacing:0!important;
+}
+.hero .hero-mark{
+  font-size:clamp(2.5rem,6.5vw,3.6rem)!important;
+  line-height:1.8!important;
+}
+@media(max-width:700px){
+  .hero h1{
+    font-family:"DiwaniJaliWeb","UKIJ Diwani Tom",serif!important;
+    font-size:clamp(2rem,7.8vw,3.2rem)!important;
+    line-height:1.85!important;
+    white-space:nowrap!important;
+    padding:0 2px 8px!important;
+  }
+  .hero .hero-mark{
+    font-family:"DiwaniJaliWeb","UKIJ Diwani Tom",serif!important;
+    font-size:clamp(2.1rem,7.7vw,2.9rem)!important;
+  }
+}
+
 </style>
 </head>
 <body>
