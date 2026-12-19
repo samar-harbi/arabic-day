@@ -663,11 +663,70 @@ footer .big,
   }
 }
 
+
+/* Final mobile and desktop calligraphy rules: one consistent Diwani treatment */
+@font-face{
+  font-family:"DiwaniJaliFinal";
+  src:url("https://rtlfonts.com/fonts/diwani/Diwani_rtlfonts.com.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+.hero{position:relative;isolation:isolate}
+.hero .living-calligraphy{
+  position:absolute!important;inset:0!important;height:100%!important;
+  z-index:1!important;opacity:.18!important;mix-blend-mode:screen!important;
+  display:block!important;overflow:hidden!important;pointer-events:none!important;
+}
+.hero .living-calligraphy span{
+  position:absolute!important;display:block!important;white-space:nowrap!important;
+  max-width:none!important;overflow:visible!important;
+  font-family:"DiwaniJaliFinal",serif!important;
+  font-size:clamp(2.7rem,7vw,5.8rem)!important;
+  line-height:1.6!important;font-weight:400!important;
+  color:#e7cda1!important;text-shadow:0 2px 12px rgba(15,8,5,.12)!important;
+  animation:diwaniFloat 18s ease-in-out infinite alternate!important;
+}
+.hero .living-calligraphy span:nth-child(1){top:8%!important;right:5%!important;left:auto!important}
+.hero .living-calligraphy span:nth-child(2){top:26%!important;left:4%!important;right:auto!important}
+.hero .living-calligraphy span:nth-child(3){top:46%!important;right:7%!important;left:auto!important}
+.hero .living-calligraphy span:nth-child(4){top:67%!important;left:8%!important;right:auto!important}
+.hero .living-calligraphy span:nth-child(5){top:84%!important;right:4%!important;left:auto!important}
+.hero .living-calligraphy span:nth-child(n+6){display:none!important}
+@keyframes diwaniFloat{from{transform:translate3d(0,-5px,0) rotate(-3deg);opacity:.12}to{transform:translate3d(0,9px,0) rotate(3deg);opacity:.27}}
+.hero .hero-inner{position:relative;z-index:2}
+.hero .ornament{z-index:1!important}
+.hero h1,.hero .hero-mark,footer .big{
+  font-family:"DiwaniJaliFinal",serif!important;
+  font-weight:400!important;font-style:normal!important;
+  font-synthesis:none!important;
+}
+.hero h1{
+  font-size:clamp(3.5rem,8.8vw,6.4rem)!important;
+  line-height:1.55!important;letter-spacing:0!important;
+  white-space:normal!important;
+}
+.hero .hero-mark{
+  font-size:clamp(2.7rem,6.2vw,3.8rem)!important;
+  line-height:1.7!important;margin:30px 0 22px!important;
+}
+@media(max-width:700px){
+  .hero{min-height:650px!important}
+  .hero-inner{padding:76px 16px 56px!important}
+  .hero h1{
+    font-size:clamp(2.5rem,9.3vw,3.45rem)!important;
+    line-height:1.75!important;white-space:nowrap!important;
+    margin:15px auto 18px!important;padding:0 2px 8px!important;
+  }
+  .hero .hero-mark{font-size:clamp(2.25rem,8vw,2.8rem)!important;margin:24px 0 18px!important}
+  .hero .living-calligraphy span{font-size:clamp(2.2rem,8vw,3.5rem)!important}
+}
+
 </style>
 </head>
 <body>
-<div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>لغة تجمعنا</span><span>إبداع وبيان</span><span>حروف عربية</span></div>
 <header class="hero">
+  <div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>لغة تجمعنا</span><span>إبداع وبيان</span><span>حروف عربية</span></div>
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
   <div class="hero-inner">
     <div class="kicker">مَعْرِضٌ تَوْعَوِيٌّ • اِحْتِفَاءً بِهُوِيَّتِنَا</div>
