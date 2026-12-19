@@ -537,6 +537,44 @@ footer .big,
   .hero .ornament:nth-of-type(n+7) { display: none !important; }
 }
 
+
+/* Final correction: match the laptop's Thuluth lettering on every screen.
+   Remove the later Diwani override from visual precedence. */
+.hero h1,
+.hero .hero-mark,
+footer .big,
+.ornament,
+.living-calligraphy span,
+.card:after {
+  font-family: "LaylaThuluthRegular", "LaylaThuluth", serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  font-synthesis: none !important;
+}
+.hero h1 {
+  white-space: nowrap !important;
+  font-size: clamp(2.05rem, 8.2vw, 5.8rem) !important;
+  line-height: 1.65 !important;
+  padding: 0.08em 0.12em 0.22em !important;
+  overflow: visible !important;
+}
+.hero .hero-mark {
+  font-size: clamp(2.25rem, 8vw, 3.3rem) !important;
+  line-height: 1.9 !important;
+  padding: 0.08em 0.12em 0.2em !important;
+}
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: clamp(2rem, 8.1vw, 3.2rem) !important;
+    line-height: 1.7 !important;
+    margin: 16px auto 22px !important;
+  }
+  .hero .hero-mark {
+    font-size: clamp(2.15rem, 8vw, 2.8rem) !important;
+    line-height: 1.9 !important;
+  }
+}
+
 </style>
 </head>
 <body>
