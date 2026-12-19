@@ -165,6 +165,7 @@ header,nav,main,footer{position:relative;z-index:1}
 .hero,nav,main,footer{position:relative;z-index:4}
 @media(prefers-reduced-motion:reduce){.living-calligraphy span{animation:none;clip-path:none;opacity:.25}}
 
+.similar-layout{padding-top:12px}.similar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.similar-tile{min-width:0;background:#fffaf1;border:1px solid #dfc9a7;border-radius:13px;padding:9px 12px;text-align:center;box-shadow:0 3px 10px #51372a0a}.similar-label{display:block;color:#92704e;font-family:"Reem Kufi",sans-serif;font-size:.78rem;margin-bottom:1px}.similar-tile .big-letters{font-size:clamp(2rem,5vw,3rem);letter-spacing:3px;line-height:1.35}.similar-layout .lead{margin-bottom:8px}@media(max-width:420px){.similar-grid{gap:8px}.similar-tile{padding:8px 5px}.similar-tile .big-letters{font-size:2rem;letter-spacing:1px}}
 </style>
 </head>
 <body>
@@ -210,12 +211,18 @@ header,nav,main,footer{position:relative;z-index:1}
 
     <details class="card reveal" id="similar" data-letter="ب">
       <summary><span class="card-top"><span class="num">٢</span><span><h3>حين تتشابه الحروف</h3><span class="summary-hint">اضغطي لمشاهدة مجموعات الحروف المتشابهة</span></span></span></summary>
-      <div class="detail">
-        <p class="lead">في العربية تتشابه حروف في شكلها العام، ويكون الفرق أحيانًا في عدد النقاط أو موضعها. وقد يلتبس التمييز بينها على بعض المتعلمين؛ لذلك نعرض كل مجموعة معًا ونلفت النظر إلى موضع الاختلاف.</p>
-        <div class="letter-group"><h4>حروف تتشابه في الشكل</h4><div class="big-letters">ب ت ث</div><p>لاحظي عدد النقاط ومكانها.</p></div>
-        <div class="letter-group"><h4>حروف تختلف بالنقطة</h4><div class="big-letters">ج ح خ</div><p>النقطة تميّز الحرف.</p></div>
-        <div class="letter-group"><h4>أمثلة أخرى</h4><div class="big-letters">د ذ　 ر ز　 س ش</div><p>قارني شكل الحرف وموقع النقطة.</p></div>
-        <div class="letter-group"><h4>تذكّري</h4><div class="big-letters">ص ض　 ط ظ　 ع غ</div><p>انتبهي إلى النقطة: وجودها أو غيابها يغيّر الحرف.</p></div>
+      <div class="detail similar-layout">
+        <p class="lead">تتشابه بعض الحروف العربية في شكلها، وقد يخلط بعض المتعلمين بينها أثناء القراءة والكتابة. تعرض المجموعات الآتية أمثلة للحروف التي قد يحدث بينها هذا الالتباس.</p>
+        <div class="similar-grid">
+          <div class="similar-tile"><span class="similar-label">المجموعة الأولى</span><div class="big-letters">ب　ت　ث</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة الثانية</span><div class="big-letters">ج　ح　خ</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة الثالثة</span><div class="big-letters">د　ذ</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة الرابعة</span><div class="big-letters">ر　ز</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة الخامسة</span><div class="big-letters">س　ش</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة السادسة</span><div class="big-letters">ص　ض</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة السابعة</span><div class="big-letters">ط　ظ</div></div>
+          <div class="similar-tile"><span class="similar-label">المجموعة الثامنة</span><div class="big-letters">ع　غ</div></div>
+        </div>
       </div>
     </details>
 
