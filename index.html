@@ -7,7 +7,7 @@
 <title>اليوم العالمي للغة العربية | معرض توعوي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fontlibrary.org//face/layla-thuluth" rel="stylesheet" type="text/css">
+<link href="https://fontlibrary.org/face/layla-thuluth" rel="stylesheet" type="text/css">
 <link href="https://db.onlinewebfonts.com/c/c82d6fda5bcbb72aa0babbcac39b3602?family=UKIJ+Diwani+Tom" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Diwani+Letter&family=Gulzar&family=Katibeh&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -325,6 +325,49 @@ footer .big{
     padding:0!important;
     overflow:visible!important;
   }
+}
+
+
+/* Single final typography and mobile layout rules */
+@media (max-width: 700px) {
+  .hero { min-height: 650px; }
+  .hero-inner { padding: 76px 16px 54px; }
+  .hero h1 {
+    font-family: "LaylaThuluthRegular", "LaylaThuluth", serif !important;
+    font-size: clamp(1.85rem, 8.2vw, 3rem) !important;
+    line-height: 1.85 !important;
+    white-space: nowrap !important;
+    width: 100%;
+    max-width: 100%;
+    margin: 12px auto 20px !important;
+    padding: 0 2px 8px !important;
+    overflow: visible !important;
+    font-weight: 400 !important;
+  }
+  .hero-mark, footer .big {
+    font-family: "LaylaThuluthRegular", "LaylaThuluth", serif !important;
+    font-weight: 400 !important;
+  }
+  .living-calligraphy { opacity: .11 !important; }
+  .living-calligraphy span {
+    font-family: "LaylaThuluthRegular", "LaylaThuluth", serif !important;
+    font-size: clamp(2.1rem, 7vw, 3.2rem) !important;
+    line-height: 1.9 !important;
+    max-width: calc(100vw - 32px) !important;
+    white-space: nowrap !important;
+    animation: arabicHandwrite 30s ease-in-out infinite !important;
+  }
+}
+.hero h1, .hero-mark, footer .big {
+  font-family: "LaylaThuluthRegular", "LaylaThuluth", serif !important;
+  font-weight: 400 !important;
+}
+@keyframes arabicHandwrite {
+  0% { clip-path: inset(0 100% 0 0); opacity: 0; transform: translateY(7px); }
+  12% { opacity: .24; }
+  38% { clip-path: inset(0 0 0 0); opacity: .24; transform: translateY(0); }
+  72% { clip-path: inset(0 0 0 0); opacity: .15; transform: translateY(-7px); }
+  94%, 100% { clip-path: inset(0 0 0 0); opacity: 0; transform: translateY(-12px); }
 }
 
 </style>
