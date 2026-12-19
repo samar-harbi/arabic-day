@@ -240,6 +240,30 @@ header,nav,main,footer{position:relative;z-index:1}
   .font-sample.persian b{font-size:clamp(1.45rem,5.8vw,1.95rem)}
 }
 
+
+/* Match the laptop's calligraphic headline on phones: same Diwani face above and below */
+.hero h1,
+footer .big{
+  font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;
+  font-weight:400!important;
+  font-style:normal;
+}
+@media(max-width:700px){
+  .hero h1{
+    font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;
+    font-size:clamp(3.1rem,11vw,4.8rem);
+    line-height:1.42;
+    padding:0 5px 8px;
+    overflow:visible;
+  }
+  footer .big{
+    font-family:"Diwani Letter","Aref Ruqaa","Amiri",serif!important;
+    font-size:clamp(2.5rem,9vw,3.5rem);
+    line-height:1.55;
+    padding:0 8px 8px;
+  }
+}
+
 </style>
 </head>
 <body>
