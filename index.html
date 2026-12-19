@@ -120,21 +120,44 @@ header,nav,main,footer{position:relative;z-index:1}
 \n
 /* Authentic Thuluth face and gentle page-wide writing animation */
 .hero h1,.hero-mark,.ornament,.card:after,footer .big{font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important}
-.living-calligraphy{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden;opacity:.17;mix-blend-mode:multiply}
-.living-calligraphy span{position:absolute;white-space:nowrap;font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important;font-size:clamp(2.6rem,7vw,6rem);color:#9b7448;line-height:1.5;direction:rtl;filter:blur(.15px);clip-path:inset(0 100% 0 0);animation:thuluthWrite 18s ease-in-out infinite}
-.living-calligraphy span:nth-child(1){top:7%;right:-8%;animation-delay:0s}
-.living-calligraphy span:nth-child(2){top:29%;left:-10%;animation-delay:3s}
-.living-calligraphy span:nth-child(3){top:52%;right:-12%;animation-delay:6s}
-.living-calligraphy span:nth-child(4){top:75%;left:-8%;animation-delay:9s}
-.living-calligraphy span:nth-child(5){top:90%;right:4%;font-size:clamp(2rem,5vw,4rem);animation-delay:12s}
-@keyframes thuluthWrite{0%,8%{clip-path:inset(0 100% 0 0);opacity:0;transform:translateX(18px)}18%,58%{clip-path:inset(0 0 0 0);opacity:1;transform:translateX(0)}72%,100%{clip-path:inset(0 0 0 100%);opacity:0;transform:translateX(-18px)}}
+.living-calligraphy{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;opacity:.15;mix-blend-mode:multiply}
+.living-calligraphy span{position:absolute;white-space:nowrap;font-family:"LaylaThuluth","LaylaThuluthRegular","Diwani Letter",serif!important;font-size:clamp(2.5rem,6vw,5.2rem);color:#9b7448;line-height:1.5;direction:rtl;clip-path:inset(0 100% 0 0);animation:thuluthWrite 42s ease-in-out infinite}
+.living-calligraphy span:nth-child(1){left:5%;top:4%;animation-delay:0.0s}
+.living-calligraphy span:nth-child(2){left:32%;top:13%;animation-delay:1.5s}
+.living-calligraphy span:nth-child(3){left:68%;top:5%;animation-delay:3.0s}
+.living-calligraphy span:nth-child(4){left:12%;top:29%;animation-delay:4.5s}
+.living-calligraphy span:nth-child(5){left:48%;top:25%;animation-delay:6.0s}
+.living-calligraphy span:nth-child(6){left:82%;top:34%;animation-delay:7.5s}
+.living-calligraphy span:nth-child(7){left:24%;top:47%;animation-delay:9.0s}
+.living-calligraphy span:nth-child(8){left:61%;top:43%;animation-delay:10.5s}
+.living-calligraphy span:nth-child(9){left:7%;top:64%;animation-delay:12.0s}
+.living-calligraphy span:nth-child(10){left:39%;top:60%;animation-delay:13.5s}
+.living-calligraphy span:nth-child(11){left:74%;top:58%;animation-delay:15.0s}
+.living-calligraphy span:nth-child(12){left:17%;top:81%;animation-delay:16.5s}
+.living-calligraphy span:nth-child(13){left:54%;top:76%;animation-delay:18.0s}
+.living-calligraphy span:nth-child(14){left:88%;top:72%;animation-delay:19.5s}
+.living-calligraphy span:nth-child(15){left:30%;top:92%;animation-delay:21.0s}
+.living-calligraphy span:nth-child(16){left:67%;top:88%;animation-delay:22.5s}
+.living-calligraphy span:nth-child(17){left:3%;top:18%;animation-delay:24.0s}
+.living-calligraphy span:nth-child(18){left:43%;top:9%;animation-delay:25.5s}
+.living-calligraphy span:nth-child(19){left:77%;top:20%;animation-delay:27.0s}
+.living-calligraphy span:nth-child(20){left:21%;top:37%;animation-delay:28.5s}
+.living-calligraphy span:nth-child(21){left:57%;top:33%;animation-delay:30.0s}
+.living-calligraphy span:nth-child(22){left:91%;top:48%;animation-delay:31.5s}
+.living-calligraphy span:nth-child(23){left:10%;top:53%;animation-delay:33.0s}
+.living-calligraphy span:nth-child(24){left:47%;top:69%;animation-delay:34.5s}
+.living-calligraphy span:nth-child(25){left:80%;top:83%;animation-delay:36.0s}
+.living-calligraphy span:nth-child(26){left:35%;top:15%;animation-delay:37.5s}
+.living-calligraphy span:nth-child(27){left:64%;top:96%;animation-delay:39.0s}
+.living-calligraphy span:nth-child(28){left:94%;top:9%;animation-delay:40.5s}
+@keyframes thuluthWrite{0%,3%{clip-path:inset(0 100% 0 0);opacity:0;transform:translateX(10px)}7%,12%{clip-path:inset(0 0 0 0);opacity:1;transform:translateX(0)}16%,100%{clip-path:inset(0 0 0 100%);opacity:0;transform:translateX(-10px)}}
 .hero,nav,main,footer{position:relative;z-index:4}
-@media(prefers-reduced-motion:reduce){.living-calligraphy span{animation:none;clip-path:none;opacity:.55}}
+@media(prefers-reduced-motion:reduce){.living-calligraphy span{animation:none;clip-path:none;opacity:.25}}
 
 </style>
 </head>
 <body>
-<div class="living-calligraphy" aria-hidden="true"><span>بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</span><span>لُغَةُ الضَّادِ</span><span>اقْرَأْ وَارْتَقِ</span><span>حُرُوفٌ تَحْيَا بِالْجَمَالِ</span><span>العَرَبِيَّةُ هُوِيَّةٌ وَإِبْدَاعٌ</span></div>
+<div class="living-calligraphy" aria-hidden="true"><span>ا</span><span>ب</span><span>ت</span><span>ث</span><span>ج</span><span>ح</span><span>خ</span><span>د</span><span>ذ</span><span>ر</span><span>ز</span><span>س</span><span>ش</span><span>ص</span><span>ض</span><span>ط</span><span>ظ</span><span>ع</span><span>غ</span><span>ف</span><span>ق</span><span>ك</span><span>ل</span><span>م</span><span>ن</span><span>ه</span><span>و</span><span>ي</span></div>
 <header class="hero">
   <div class="ornament one" aria-hidden="true">ض</div><div class="ornament two" aria-hidden="true">ع</div>
   <div class="hero-inner">
