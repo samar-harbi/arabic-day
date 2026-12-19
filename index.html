@@ -462,6 +462,48 @@ footer .big {
   .living-calligraphy span { animation: none !important; clip-path: none !important; opacity: .45 !important; }
 }
 
+
+/* AUTHORITATIVE ARABIC DISPLAY FONT — remove mobile fallback differences */
+.hero h1,
+.hero .hero-mark,
+footer .big,
+.living-calligraphy span{
+  font-family:"LaylaThuluthRegular"!important;
+  font-weight:normal!important;
+  font-style:normal!important;
+  font-synthesis:none;
+  font-kerning:normal;
+  direction:rtl;
+  unicode-bidi:plaintext;
+}
+.hero h1{
+  white-space:nowrap!important;
+  width:100%!important;
+  max-width:100%!important;
+  font-size:clamp(1.7rem,6.6vw,3.35rem)!important;
+  line-height:1.9!important;
+  letter-spacing:0!important;
+  padding:0 2px 8px!important;
+  margin:18px auto 24px!important;
+  overflow:visible!important;
+}
+.hero .hero-mark{
+  font-size:clamp(2rem,7.2vw,2.8rem)!important;
+  line-height:1.9!important;
+  padding:0 4px 8px!important;
+  overflow:visible!important;
+}
+.living-calligraphy span{
+  white-space:nowrap;
+  line-height:2!important;
+  padding:.15em .2em .3em!important;
+  overflow:visible!important;
+}
+@media(max-width:700px){
+  .hero h1{font-size:clamp(1.7rem,6.6vw,2.8rem)!important;line-height:1.95!important}
+  .hero .hero-mark{font-size:clamp(2rem,7vw,2.55rem)!important;line-height:2!important}
+}
+
 </style>
 </head>
 <body>
