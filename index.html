@@ -722,6 +722,67 @@ footer .big,
   .hero .living-calligraphy span{font-size:clamp(2.2rem,8vw,3.5rem)!important}
 }
 
+
+/* Mobile + desktop final typography override: load the actual Diwani webfont */
+@font-face{
+  font-family:"DiwaniJaliFinal";
+  src:url("https://rtlfonts.com/fonts/diwani/Diwani_rtlfonts.com.woff2?v=20261220") format("woff2");
+  font-style:normal;
+  font-weight:400;
+  font-display:block;
+}
+.hero h1,
+.hero .hero-mark,
+footer .big{
+  font-family:"DiwaniJaliFinal",serif!important;
+  font-style:normal!important;
+  font-weight:400!important;
+  font-synthesis:none!important;
+  font-feature-settings:normal!important;
+}
+.hero h1{
+  line-height:1.65!important;
+  overflow:visible!important;
+  text-wrap:balance;
+}
+.hero .hero-mark,footer .big{
+  line-height:1.8!important;
+  overflow:visible!important;
+}
+.living-calligraphy span{
+  font-family:"DiwaniJaliFinal",serif!important;
+  font-weight:400!important;
+}
+@media(max-width:700px){
+  .hero{min-height:650px!important}
+  .hero-inner{padding:76px 16px 56px!important}
+  .hero h1{
+    font-family:"DiwaniJaliFinal",serif!important;
+    font-size:clamp(2.45rem,9.2vw,3.45rem)!important;
+    line-height:1.85!important;
+    white-space:normal!important;
+    max-width:100%!important;
+    margin:16px auto 20px!important;
+    padding:0 4px 12px!important;
+  }
+  .hero .hero-mark{
+    font-family:"DiwaniJaliFinal",serif!important;
+    font-size:clamp(2.1rem,7.8vw,2.8rem)!important;
+    line-height:1.9!important;
+    margin:22px 0 18px!important;
+  }
+  footer .big{
+    font-family:"DiwaniJaliFinal",serif!important;
+    font-size:clamp(2.3rem,8vw,3.2rem)!important;
+    line-height:1.9!important;
+  }
+  .hero .living-calligraphy span{
+    font-family:"DiwaniJaliFinal",serif!important;
+    font-size:clamp(2.1rem,7.6vw,3.1rem)!important;
+    line-height:1.7!important;
+  }
+}
+
 </style>
 </head>
 <body>
