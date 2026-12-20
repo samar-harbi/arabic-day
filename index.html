@@ -783,11 +783,42 @@ footer .big{
   }
 }
 
+
+/* Final mobile/desktop typography override: use the loaded Diwani webfont consistently */
+.hero h1,.hero .hero-mark,.ornament,.card:after,footer .big,
+.living-calligraphy span,.font-sample.diwani b{
+  font-family:"UKIJ Diwani Tom","Amiri",serif!important;
+  font-weight:400!important;
+}
+.hero .hero-mark,footer .big{line-height:1.8}
+.living-calligraphy span{font-size:clamp(3rem,8vw,6.5rem)!important;line-height:1.8!important}
+@media(max-width:700px){
+  .hero{min-height:620px}
+  .hero-inner{padding:76px 16px 54px}
+  .hero h1{
+    font-family:"UKIJ Diwani Tom","Amiri",serif!important;
+    font-size:clamp(2.65rem,10vw,4.15rem)!important;
+    line-height:1.65!important;
+    max-width:100%;
+    margin:12px auto 18px;
+    padding:0 2px 8px;
+    overflow:visible;
+  }
+  .hero .hero-mark{font-size:2.1rem!important;margin:25px 0 18px}
+  footer .big{font-size:clamp(2.2rem,8vw,3.2rem)!important;line-height:1.9!important}
+  .ornament{opacity:.12}
+  .living-calligraphy{opacity:.13!important}
+  .living-calligraphy span{font-size:clamp(2.5rem,8vw,3.6rem)!important;max-width:88vw}
+}
+@media(max-width:390px){
+  .hero h1{font-size:2.5rem!important;line-height:1.7!important}
+}
+
 </style>
 </head>
 <body>
 <header class="hero">
-  <div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>لغة تجمعنا</span><span>إبداع وبيان</span><span>حروف عربية</span></div>
+  <div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span></div>
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
   <div class="hero-inner">
     <div class="kicker">مَعْرِضٌ تَوْعَوِيٌّ • اِحْتِفَاءً بِهُوِيَّتِنَا</div>
