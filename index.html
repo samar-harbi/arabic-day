@@ -966,45 +966,37 @@ footer .big,
 }
 
 
-/* Single reliable Diwani Letter webfont for iOS Safari and desktop */
-@font-face {
-  font-family: "DiwaniMobileFix";
-  src: url("https://rtlfonts.com/fonts/diwani-letter/diwani-letter_rtlfonts.com.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
+/* Final font override: use the verified UKIJ Diwani Tom WOFF2 face on every device */
 .hero h1,
 .hero .hero-mark,
 footer .big {
-  font-family: "DiwaniMobileFix", "Diwani Letter", serif !important;
+  font-family: "UKIJDiwaniLocal" !important;
   font-style: normal !important;
   font-weight: 400 !important;
   font-synthesis: none !important;
-  letter-spacing: normal !important;
+  letter-spacing: 0 !important;
 }
-.hero h1 { font-size: clamp(2.6rem, 5.5vw, 4.5rem); line-height: 1.55; }
+.hero h1 { font-size: clamp(2.6rem, 5.5vw, 4.5rem); line-height: 1.65; }
 .hero .hero-mark { font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.7; }
 @media (max-width: 700px) {
   .hero h1 {
-    font-family: "DiwaniMobileFix", "Diwani Letter", serif !important;
+    font-family: "UKIJDiwaniLocal" !important;
     font-size: clamp(2rem, 7.4vw, 2.8rem) !important;
-    line-height: 1.55 !important;
+    line-height: 1.65 !important;
     white-space: normal !important;
     max-width: 100% !important;
   }
   .hero .hero-mark {
-    font-family: "DiwaniMobileFix", "Diwani Letter", serif !important;
+    font-family: "UKIJDiwaniLocal" !important;
     font-size: clamp(1.8rem, 6vw, 2.25rem) !important;
-    line-height: 1.65 !important;
+    line-height: 1.7 !important;
   }
   footer .big {
-    font-family: "DiwaniMobileFix", "Diwani Letter", serif !important;
+    font-family: "UKIJDiwaniLocal" !important;
     font-size: clamp(2rem, 7vw, 2.7rem) !important;
     line-height: 1.7 !important;
   }
 }
-
 </style>
 </head>
 <body>
