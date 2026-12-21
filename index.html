@@ -875,6 +875,65 @@ footer .big { line-height: 1.65; }
   .hero-mark, .ornament, .arabic-wall span, .living-calligraphy span,
   .card:after, footer .big { font-family:"UKIJDiwaniLocal" !important; }
 }
+
+
+/* Mobile fit correction: keep the title and paragraph comfortably inside the frame */
+@media (max-width: 700px) {
+  .hero {
+    min-height: 0 !important;
+    padding: 0;
+  }
+  .hero-inner {
+    width: 100%;
+    max-width: 100%;
+    padding: 66px 28px 48px !important;
+  }
+  .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    margin: 18px auto 22px !important;
+    padding: 0 8px 10px !important;
+    box-sizing: border-box;
+    font-size: clamp(2.05rem, 7.8vw, 3.15rem) !important;
+    line-height: 1.48 !important;
+    overflow-wrap: normal;
+    text-wrap: balance;
+  }
+  .hero .intro {
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto 26px !important;
+    padding: 0 10px;
+    box-sizing: border-box;
+    font-size: clamp(.94rem, 3.7vw, 1.08rem) !important;
+    line-height: 2 !important;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+  .hero .hero-mark {
+    margin: 24px auto 20px !important;
+    font-size: clamp(1.8rem, 6.5vw, 2.25rem) !important;
+    line-height: 1.55 !important;
+  }
+  .hero .identity {
+    width: 100%;
+    max-width: 34rem;
+    margin: 28px auto 0 !important;
+    padding: 0 6px;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: 8px 16px;
+    font-size: .82rem !important;
+    line-height: 1.9;
+  }
+  .hero .cta { margin-top: 6px; }
+}
+@media (max-width: 390px) {
+  .hero-inner { padding: 58px 22px 42px !important; }
+  .hero h1 { font-size: 2.05rem !important; }
+  .hero .intro { font-size: .92rem !important; }
+}
+
 </style>
 </head>
 <body>
