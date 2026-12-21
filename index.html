@@ -1105,17 +1105,40 @@ footer .big {
   .hero .identity { font-size: .78rem !important; }
 }
 
-/* Emergency mobile readability fix after malformed glyph rendering */
+/* Arabic shaping fix: keep the uploaded Diwani font active on iOS and Android */
+.hero h1,
+.hero .hero-mark,
+footer .big {
+  font-family: "DiwaniSamtUser" !important;
+  font-feature-settings: "ccmp" 1, "rlig" 1, "liga" 1, "calt" 1, "init" 1, "medi" 1, "fina" 1;
+  font-kerning: normal;
+  font-variant-ligatures: contextual common-ligatures;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-synthesis: none !important;
+  letter-spacing: 0 !important;
+}
 @media (max-width: 700px) {
-  .hero h1, .hero .hero-mark, footer .big {
-    font-family: "Amiri", serif !important;
-    font-style: normal !important;
-    font-weight: 400 !important;
-    font-synthesis: none !important;
+  .hero h1 {
+    font-family: "DiwaniSamtUser" !important;
+    font-size: clamp(2.1rem, 7.6vw, 2.85rem) !important;
+    line-height: 1.8 !important;
+    padding: 0 4px 10px !important;
+    margin: 18px auto 20px !important;
+    text-align: center;
+    text-wrap: balance;
   }
-  .hero h1 { font-size: clamp(2rem, 7.4vw, 2.8rem) !important; line-height: 1.65 !important; }
-  .hero .hero-mark { font-size: clamp(1.8rem, 6vw, 2.25rem) !important; line-height: 1.7 !important; }
-  footer .big { font-size: clamp(2rem, 7vw, 2.7rem) !important; line-height: 1.7 !important; }
+  .hero .hero-mark {
+    font-family: "DiwaniSamtUser" !important;
+    font-size: clamp(1.9rem, 6.8vw, 2.35rem) !important;
+    line-height: 1.9 !important;
+    margin: 18px auto 22px !important;
+  }
+  footer .big {
+    font-family: "DiwaniSamtUser" !important;
+    font-size: clamp(2rem, 7vw, 2.6rem) !important;
+    line-height: 1.9 !important;
+  }
 }
 </style>
 </head>
