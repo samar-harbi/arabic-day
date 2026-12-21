@@ -965,11 +965,18 @@ footer .big,
 }
 
 
-/* Final mobile/desktop font: true Diwani Jali, including Arabic ض glyph */
+/* Final font: the user's uploaded Diwani Al-Samt, hosted in this repository */
+@font-face {
+  font-family: "DiwaniSamtUser";
+  src: url("./fonts/diwani-samt.woff2?v=20261221") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 .hero h1,
 .hero .hero-mark,
 footer .big {
-  font-family: "ArabicDiwaniJali" !important;
+  font-family: "DiwaniSamtUser" !important;
   font-style: normal !important;
   font-weight: 400 !important;
   font-synthesis: none !important;
@@ -979,19 +986,19 @@ footer .big {
 .hero .hero-mark { font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.7; }
 @media (max-width: 700px) {
   .hero h1 {
-    font-family: "ArabicDiwaniJali" !important;
+    font-family: "DiwaniSamtUser" !important;
     font-size: clamp(2rem, 7.4vw, 2.8rem) !important;
     line-height: 1.65 !important;
     white-space: normal !important;
     max-width: 100% !important;
   }
   .hero .hero-mark {
-    font-family: "ArabicDiwaniJali" !important;
+    font-family: "DiwaniSamtUser" !important;
     font-size: clamp(1.8rem, 6vw, 2.25rem) !important;
     line-height: 1.7 !important;
   }
   footer .big {
-    font-family: "ArabicDiwaniJali" !important;
+    font-family: "DiwaniSamtUser" !important;
     font-size: clamp(2rem, 7vw, 2.7rem) !important;
     line-height: 1.7 !important;
   }
