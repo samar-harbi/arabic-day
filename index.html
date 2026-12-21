@@ -1735,6 +1735,30 @@ footer:before{
  .story-photo,.section h2,.section-head .eyebrow{animation:none!important;transition:none!important}
 }
 
+
+/* Restore the first story card to its rich brown identity */
+#sections .cards>.story{
+  background:linear-gradient(115deg,#4b3028 0%,#604235 52%,#72513e 100%)!important;
+  color:#fff5e6!important;border:1px solid #b89561!important;
+}
+#sections .cards>.story h3{color:#f2dcb8!important}
+#sections .cards>.story p{color:#f0e2d0!important}
+#sections .cards>.story .summary-hint{color:#ead9bf!important}
+#sections .cards>.story .num{background:#d4b47d!important;color:#3b261f!important}
+#sections .cards>.story .detail{border-color:rgba(224,195,140,.35)!important}
+#sections .cards>.story .story-person{background:#fff8ed!important;color:#382820!important}
+/* Decorative letters beside every section title: Persian calligraphic style */
+@import url('https://fonts.googleapis.com/css2?family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap');
+#sections .cards>.card:after{
+  font-family:"Gulzar","Noto Nastaliq Urdu",serif!important;
+  font-style:normal!important;font-weight:400!important;
+  font-size:clamp(7rem,13vw,10rem)!important;
+  line-height:1.2!important;
+  color:rgba(154,109,55,.13)!important;
+  text-shadow:0 2px 10px rgba(198,163,107,.12)!important;
+}
+#sections .cards>.story:after{color:rgba(240,216,174,.12)!important}
+
 </style>
 </head>
 <body>
