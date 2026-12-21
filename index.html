@@ -934,6 +934,37 @@ footer .big { line-height: 1.65; }
   .hero .intro { font-size: .92rem !important; }
 }
 
+
+
+/* Use the actual Google Fonts Diwani Letter face for the requested wording */
+.hero h1,
+.hero .hero-mark,
+footer .big,
+.living-calligraphy span,
+.ornament,
+.arabic-wall span,
+.card:after {
+  font-family: "Diwani Letter" !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+.hero .hero-mark {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+@media (max-width: 700px) {
+  .hero h1 {
+    font-family: "Diwani Letter" !important;
+    font-size: clamp(2.05rem, 7.8vw, 3.15rem) !important;
+    line-height: 1.48 !important;
+  }
+  .hero .hero-mark {
+    font-family: "Diwani Letter" !important;
+    font-size: clamp(1.8rem, 6.5vw, 2.25rem) !important;
+    line-height: 1.55 !important;
+  }
+}
+
 </style>
 </head>
 <body>
