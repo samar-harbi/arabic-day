@@ -1105,11 +1105,11 @@ footer .big {
   .hero .identity { font-size: .78rem !important; }
 }
 
-/* Readable Arabic joining: preserve required cursive shaping, disable decorative ligature substitutions */
+/* Mobile-safe Arabic typography: prioritize correct connected words until Diwani is Safari-compatible */
 .hero h1,
 .hero .hero-mark,
 footer .big {
-  font-family: "DiwaniSamtUser" !important;
+  font-family: "Amiri", "Noto Naskh Arabic", serif !important;
   font-style: normal !important;
   font-weight: 400 !important;
   font-synthesis: none !important;
@@ -1117,29 +1117,37 @@ footer .big {
   direction: rtl;
   unicode-bidi: plaintext;
   font-kerning: normal;
-  font-variant-ligatures: no-common-ligatures;
-  font-feature-settings: "rlig" 1, "calt" 0, "liga" 0, "clig" 0;
+  font-variant-ligatures: normal;
+  font-feature-settings: normal;
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.1rem);
+  line-height: 1.6;
+}
+.hero .hero-mark {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.7;
 }
 @media (max-width: 700px) {
   .hero h1 {
-    font-family: "DiwaniSamtUser" !important;
-    font-size: clamp(2rem, 7.2vw, 2.7rem) !important;
-    line-height: 1.9 !important;
-    padding: 0 6px 12px !important;
+    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
+    font-size: clamp(2rem, 7.2vw, 2.65rem) !important;
+    line-height: 1.7 !important;
     margin: 18px auto 20px !important;
+    padding: 0 6px 8px !important;
     text-align: center;
     text-wrap: balance;
   }
   .hero .hero-mark {
-    font-family: "DiwaniSamtUser" !important;
-    font-size: clamp(1.85rem, 6.5vw, 2.3rem) !important;
-    line-height: 2 !important;
+    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
+    font-size: clamp(1.85rem, 6.5vw, 2.25rem) !important;
+    line-height: 1.8 !important;
     margin: 18px auto 22px !important;
   }
   footer .big {
-    font-family: "DiwaniSamtUser" !important;
+    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
     font-size: clamp(1.95rem, 6.8vw, 2.5rem) !important;
-    line-height: 1.9 !important;
+    line-height: 1.8 !important;
   }
 }
 
