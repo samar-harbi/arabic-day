@@ -1105,7 +1105,7 @@ footer .big {
   .hero .identity { font-size: .78rem !important; }
 }
 
-/* Correct Arabic shaping: let iOS/Safari select joining forms automatically */
+/* Readable Arabic joining: preserve required cursive shaping, disable decorative ligature substitutions */
 .hero h1,
 .hero .hero-mark,
 footer .big {
@@ -1117,28 +1117,28 @@ footer .big {
   direction: rtl;
   unicode-bidi: plaintext;
   font-kerning: normal;
-  font-variant-ligatures: normal;
-  /* Do not force init/medi/fina manually: the browser shapes Arabic contextually. */
+  font-variant-ligatures: no-common-ligatures;
+  font-feature-settings: "rlig" 1, "calt" 0, "liga" 0, "clig" 0;
 }
 @media (max-width: 700px) {
   .hero h1 {
     font-family: "DiwaniSamtUser" !important;
-    font-size: clamp(2.1rem, 7.6vw, 2.85rem) !important;
-    line-height: 1.8 !important;
-    padding: 0 4px 10px !important;
+    font-size: clamp(2rem, 7.2vw, 2.7rem) !important;
+    line-height: 1.9 !important;
+    padding: 0 6px 12px !important;
     margin: 18px auto 20px !important;
     text-align: center;
     text-wrap: balance;
   }
   .hero .hero-mark {
     font-family: "DiwaniSamtUser" !important;
-    font-size: clamp(1.9rem, 6.8vw, 2.35rem) !important;
-    line-height: 1.9 !important;
+    font-size: clamp(1.85rem, 6.5vw, 2.3rem) !important;
+    line-height: 2 !important;
     margin: 18px auto 22px !important;
   }
   footer .big {
     font-family: "DiwaniSamtUser" !important;
-    font-size: clamp(2rem, 7vw, 2.6rem) !important;
+    font-size: clamp(1.95rem, 6.8vw, 2.5rem) !important;
     line-height: 1.9 !important;
   }
 }
