@@ -814,6 +814,45 @@ footer .big{
   .hero h1{font-size:2.5rem!important;line-height:1.7!important}
 }
 
+
+
+/* Final agreed identity: Diwani Jali across the main calligraphy */
+.hero h1,
+.hero-mark,
+.ornament,
+.arabic-wall span,
+.living-calligraphy span,
+.card:after,
+footer .big {
+  font-family: "UKIJ Diwani Tom", "Diwani Letter", "Aref Ruqaa", serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+.hero h1 {
+  line-height: 1.42;
+  padding: 0 8px 12px;
+  overflow: visible;
+}
+.hero-mark { line-height: 1.6; }
+footer .big { line-height: 1.65; }
+.living-calligraphy span { line-height: 1.8; }
+@media (max-width: 700px) {
+  .hero h1 {
+    font-family: "UKIJ Diwani Tom", "Diwani Letter", "Aref Ruqaa", serif !important;
+    font-size: clamp(3rem, 11vw, 4.7rem);
+    line-height: 1.55;
+    padding: 0 6px 14px;
+  }
+  .hero-mark { font-size: clamp(2rem, 8vw, 2.6rem); }
+  footer .big {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+    line-height: 1.7;
+  }
+  .ornament, .arabic-wall span, .living-calligraphy span {
+    font-family: "UKIJ Diwani Tom", "Diwani Letter", "Aref Ruqaa", serif !important;
+  }
+}
+
 </style>
 </head>
 <body>
