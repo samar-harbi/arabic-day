@@ -853,6 +853,40 @@ footer .big { line-height: 1.65; }
   }
 }
 
+
+
+/* Load the actual Diwani font file, not just a font-family name */
+@font-face {
+  font-family: "SiteDiwani";
+  src: url("https://db.onlinewebfonts.com/t/c82d6fda5bcbb72aa0babbcac39b3602.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/c82d6fda5bcbb72aa0babbcac39b3602.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.hero h1,
+.hero-mark,
+.ornament,
+.arabic-wall span,
+.living-calligraphy span,
+.card:after,
+footer .big {
+  font-family: "SiteDiwani", "UKIJ Diwani Tom", serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+@media (max-width: 700px) {
+  .hero h1,
+  .hero-mark,
+  .ornament,
+  .arabic-wall span,
+  .living-calligraphy span,
+  .card:after,
+  footer .big {
+    font-family: "SiteDiwani", "UKIJ Diwani Tom", serif !important;
+  }
+}
+
 </style>
 </head>
 <body>
