@@ -1541,9 +1541,105 @@ footer .big {
  .hero,.hero:before,.hero:after,.hero .living-calligraphy span,.hero .ornament,.card[open] .detail{animation:none!important}
 }
 
+
+/* Site-wide Diwani handwritten atmosphere */
+@font-face{
+  font-family:"DiwaniHand";
+  src:url("https://rtlfonts.com/fonts/diwani/Diwani_rtlfonts.com.woff2?v=20261221") format("woff2");
+  font-style:normal;font-weight:400;font-display:swap;
+}
+.ambient-diwan{
+  position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none;
+  contain:layout paint;opacity:.19;
+}
+.ambient-diwan span{
+  position:absolute;display:block;white-space:nowrap;direction:rtl;
+  font-family:"DiwaniHand","DiwaniJaliFinal","Diwani Letter",serif!important;
+  font-size:clamp(3.4rem,8vw,7.5rem);font-weight:400;font-style:normal;
+  color:#a77b43;text-shadow:0 0 12px rgba(207,165,99,.28),0 2px 2px rgba(65,38,23,.12);
+  animation:diwanHandWrite 19s ease-in-out infinite;
+  will-change:transform,opacity,clip-path;
+}
+.ambient-diwan span:nth-child(1){top:7%;right:-4%;animation-delay:-2s}
+.ambient-diwan span:nth-child(2){top:22%;left:-5%;font-size:clamp(3rem,7vw,6rem);animation-delay:-8s}
+.ambient-diwan span:nth-child(3){top:43%;right:-6%;animation-delay:-12s}
+.ambient-diwan span:nth-child(4){top:62%;left:-7%;font-size:clamp(3.4rem,7.5vw,6.8rem);animation-delay:-5s}
+.ambient-diwan span:nth-child(5){top:79%;right:-5%;animation-delay:-15s}
+.ambient-diwan span:nth-child(6){top:91%;left:15%;font-size:clamp(2.8rem,6vw,5rem);animation-delay:-10s}
+@keyframes diwanHandWrite{
+  0%{clip-path:inset(0 100% 0 0);opacity:0;transform:translate3d(0,14px,0) rotate(-5deg)}
+  14%{clip-path:inset(0 0 0 0);opacity:.75}
+  48%{clip-path:inset(0 0 0 0);opacity:.42;transform:translate3d(15px,-12px,0) rotate(2deg)}
+  84%{clip-path:inset(0 0 0 0);opacity:.68;transform:translate3d(-10px,7px,0) rotate(-2deg)}
+  100%{clip-path:inset(0 0 0 100%);opacity:0;transform:translate3d(-18px,-12px,0) rotate(4deg)}
+}
+/* The entire page breathes with subtle light, shimmer and depth */
+body{
+  background:linear-gradient(125deg,#f8f1e6,#f1e5d3 38%,#fbf6ed 68%,#eee0cc);
+  background-size:240% 240%;animation:pageBreath 32s ease-in-out infinite alternate;
+}
+body:after{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.28;
+  background:radial-gradient(circle at 12% 32%,rgba(255,255,255,.75) 0 1px,transparent 2px),
+  radial-gradient(circle at 84% 68%,rgba(198,163,107,.32) 0 1.5px,transparent 3px),
+  radial-gradient(circle at 48% 88%,rgba(255,255,255,.65) 0 1px,transparent 2px);
+  background-size:170px 190px,230px 210px,290px 260px;
+  animation:pageSparkle 25s linear infinite;
+}
+@keyframes pageBreath{from{background-position:0% 20%}to{background-position:100% 80%}}
+@keyframes pageSparkle{from{transform:translate3d(-8px,0,0)}to{transform:translate3d(12px,-18px,0)}}
+nav{z-index:40!important}
+.hero{z-index:2!important}
+.section,footer{position:relative;z-index:2}
+.section{isolation:isolate}
+.section:before{
+  content:"";position:absolute;inset:12px 0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 10% 30%,rgba(210,177,126,.12),transparent 32%),
+  radial-gradient(ellipse at 90% 75%,rgba(255,255,255,.42),transparent 35%);
+  animation:sectionGlow 16s ease-in-out infinite alternate;
+}
+@keyframes sectionGlow{from{opacity:.35;transform:translateY(8px)}to{opacity:.9;transform:translateY(-8px)}}
+.card{
+  background:linear-gradient(135deg,rgba(255,251,244,.97),rgba(240,227,209,.96),rgba(255,250,241,.97));
+  background-size:200% 200%;
+  animation:cardGlow 18s ease-in-out infinite alternate;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s ease,border-color .5s ease;
+}
+@keyframes cardGlow{from{background-position:0% 30%}to{background-position:100% 70%}}
+.card:before{
+  content:"";position:absolute;inset:-120% -40%;z-index:0;pointer-events:none;
+  background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.42) 49%,rgba(226,194,139,.16) 51%,transparent 58%);
+  transform:translateX(-65%) rotate(8deg);animation:cardShimmer 13s ease-in-out infinite;
+}
+@keyframes cardShimmer{0%,58%{transform:translateX(-70%) rotate(8deg)}100%{transform:translateX(70%) rotate(8deg)}}
+.card>*{position:relative;z-index:1}
+.section h2,.section-head .eyebrow{animation:headingGlow 7s ease-in-out infinite}
+@keyframes headingGlow{0%,100%{text-shadow:0 0 0 rgba(198,163,107,0)}50%{text-shadow:0 0 18px rgba(198,163,107,.24)}}
+.cta,.navinner a{transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+.cta:hover,.navinner a:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(125,88,49,.16)}
+footer{overflow:hidden}
+footer:before{
+  content:"";position:absolute;inset:-50%;pointer-events:none;
+  background:linear-gradient(115deg,transparent 45%,rgba(237,208,155,.13) 50%,transparent 55%);
+  animation:footerShine 16s linear infinite;
+}
+@keyframes footerShine{from{transform:translateX(-35%)}to{transform:translateX(35%)}}
+@media(max-width:700px){
+ .ambient-diwan{opacity:.13}
+ .ambient-diwan span{font-size:clamp(2.8rem,12vw,4.8rem)}
+ .ambient-diwan span:nth-child(6){display:none}
+ .card:before{animation-duration:18s}
+}
+@media(prefers-reduced-motion:reduce){
+ body,body:after,.ambient-diwan span,.section:before,.card,.card:before,
+ .section h2,.section-head .eyebrow,footer:before{animation:none!important}
+}
+
 </style>
 </head>
 <body>
+<div class="ambient-diwan" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>اقرأ وارتقِ</span><span>لغتي حياة</span></div>
+
 <header class="hero">
   <div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span></div>
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
