@@ -1105,18 +1105,20 @@ footer .big {
   .hero .identity { font-size: .78rem !important; }
 }
 
-/* Arabic shaping fix: keep the uploaded Diwani font active on iOS and Android */
+/* Correct Arabic shaping: let iOS/Safari select joining forms automatically */
 .hero h1,
 .hero .hero-mark,
 footer .big {
   font-family: "DiwaniSamtUser" !important;
-  font-feature-settings: "ccmp" 1, "rlig" 1, "liga" 1, "calt" 1, "init" 1, "medi" 1, "fina" 1;
-  font-kerning: normal;
-  font-variant-ligatures: contextual common-ligatures;
-  direction: rtl;
-  unicode-bidi: isolate;
+  font-style: normal !important;
+  font-weight: 400 !important;
   font-synthesis: none !important;
   letter-spacing: 0 !important;
+  direction: rtl;
+  unicode-bidi: plaintext;
+  font-kerning: normal;
+  font-variant-ligatures: normal;
+  /* Do not force init/medi/fina manually: the browser shapes Arabic contextually. */
 }
 @media (max-width: 700px) {
   .hero h1 {
@@ -1140,6 +1142,7 @@ footer .big {
     line-height: 1.9 !important;
   }
 }
+
 </style>
 </head>
 <body>
