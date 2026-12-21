@@ -1850,6 +1850,45 @@ footer:before{
  .hero-persian-letters span:nth-child(5),.hero-persian-letters span:nth-child(8){display:none}
 }
 @media(prefers-reduced-motion:reduce){.hero-persian-letters span{animation:none;opacity:.3}}
+
+/* Persian Nastaliq calligraphy: floating letters on both brown banners */
+.hero-persian-letters span,
+.footer-persian-letters span{
+ font-family:"Gulzar","Noto Nastaliq Urdu",serif!important;
+ font-weight:400!important;
+ font-style:normal!important;
+ font-feature-settings:"kern" 1,"liga" 1;
+}
+.footer-persian-letters{
+ position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;
+ user-select:none;opacity:1;
+}
+.footer-persian-letters span{
+ position:absolute;display:block;font-size:clamp(3rem,7vw,6rem);
+ line-height:1.6;color:rgba(239,211,166,.34);
+ text-shadow:0 2px 12px rgba(12,7,5,.2);
+ animation:footerPersianFloat 15s ease-in-out infinite;
+}
+.footer-persian-letters span:nth-child(1){top:4%;left:7%;animation-delay:0s}
+.footer-persian-letters span:nth-child(2){top:28%;right:8%;animation-delay:1.8s}
+.footer-persian-letters span:nth-child(3){top:58%;left:13%;animation-delay:3.6s}
+.footer-persian-letters span:nth-child(4){top:12%;right:34%;animation-delay:5.4s}
+.footer-persian-letters span:nth-child(5){top:66%;right:28%;animation-delay:7.2s}
+.footer-persian-letters span:nth-child(6){top:38%;left:42%;animation-delay:9s}
+.footer-persian-letters span:nth-child(7){top:8%;right:70%;animation-delay:10.8s}
+.footer-persian-letters span:nth-child(8){top:72%;left:70%;animation-delay:12.6s}
+footer#contact{position:relative;isolation:isolate;overflow:hidden}
+footer#contact>.big,footer#contact>p{position:relative;z-index:2}
+@keyframes footerPersianFloat{
+ 0%,100%{opacity:.12;transform:translate3d(0,10px,0) rotate(-6deg)}
+ 22%,75%{opacity:.62;transform:translate3d(0,-7px,0) rotate(3deg)}
+}
+@media(max-width:700px){
+ .hero-persian-letters span{font-size:clamp(3.2rem,13vw,4.8rem)!important}
+ .footer-persian-letters span{font-size:clamp(2.7rem,12vw,4rem)}
+ .footer-persian-letters span:nth-child(4),.footer-persian-letters span:nth-child(7){display:none}
+}
+@media(prefers-reduced-motion:reduce){.footer-persian-letters span{animation:none;opacity:.3}}
 </style>
 </head>
 <body>
@@ -1871,9 +1910,6 @@ footer:before{
     </div>
   </div>
 </header>
-<nav><div class="navinner">
-<a href="#stories">حكايات لم تهزمها الحروف</a><a href="#similar">حين تتشابه الحروف</a><a href="#sound">بين صوت الحرف واسمه</a><a href="#writing">الكتابة ليست سباقًا</a><a href="#spelling">أصوات تتداخل</a><a href="#strengths">خلف الصعوبة قدرات</a><a href="#beauty">العربية جمال وثراء</a>
-</div></nav>
 <main id="sections" class="shell">
 <section class="section">
 
@@ -1970,7 +2006,7 @@ footer:before{
 
 </section>
 </main>
-<footer id="contact"><div class="big">لُغَةٌ تُلْهِمُ… وَحُرُوفٌ تَجْمَعُنَا</div><p>إعداد وتنفيذ: <strong>سمر محمد حربي</strong> — معلمة صعوبات التعلّم</p><p>الابتدائية الثالثة بأبو عريش | مديرة المدرسة: رقية الحدادي</p><p style="font-size:.82rem;color:#c8b49a;margin-top:18px">اليوم العالمي للغة العربية</p></footer>
+<footer id="contact"><div class="footer-persian-letters" aria-hidden="true"><span>ع</span><span>ض</span><span>ق</span><span>ن</span><span>ل</span><span>م</span><span>ر</span><span>ك</span></div><div class="big">لُغَةٌ تُلْهِمُ… وَحُرُوفٌ تَجْمَعُنَا</div><p>إعداد وتنفيذ: <strong>سمر محمد حربي</strong> — معلمة صعوبات التعلّم</p><p>الابتدائية الثالثة بأبو عريش | مديرة المدرسة: رقية الحدادي</p><p style="font-size:.82rem;color:#c8b49a;margin-top:18px">اليوم العالمي للغة العربية</p></footer>
 <script>
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);} });
