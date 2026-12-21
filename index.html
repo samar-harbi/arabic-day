@@ -1823,6 +1823,33 @@ footer:before{
   border:1px solid #b89561!important;border-radius:9px;
 }
 
+
+/* Floating Persian-script letters confined to the brown hero banner */
+.hero{position:relative}
+.hero-persian-letters{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;user-select:none}
+.hero-persian-letters span{
+ position:absolute;display:block;font-family:"Gulzar","Noto Nastaliq Urdu",serif!important;
+ font-size:clamp(3.2rem,7vw,6.4rem);font-weight:400;line-height:1.5;
+ color:rgba(239,211,166,.42);text-shadow:0 2px 12px rgba(12,7,5,.18);
+ opacity:0;animation:heroPersianFloat 13s ease-in-out infinite;
+}
+.hero-persian-letters span:nth-child(1){top:12%;left:8%;animation-delay:0s}
+.hero-persian-letters span:nth-child(2){top:28%;right:8%;animation-delay:1.7s}
+.hero-persian-letters span:nth-child(3){top:55%;left:5%;animation-delay:3.4s}
+.hero-persian-letters span:nth-child(4){top:72%;right:12%;animation-delay:5.1s}
+.hero-persian-letters span:nth-child(5){top:8%;right:32%;animation-delay:6.8s}
+.hero-persian-letters span:nth-child(6){top:62%;left:34%;animation-delay:8.5s}
+.hero-persian-letters span:nth-child(7){top:38%;right:28%;animation-delay:10.2s}
+.hero-persian-letters span:nth-child(8){top:82%;left:68%;animation-delay:11.9s}
+@keyframes heroPersianFloat{
+ 0%,100%{opacity:0;transform:translate3d(0,12px,0) rotate(-7deg)}
+ 18%,72%{opacity:.78;transform:translate3d(0,-5px,0) rotate(2deg)}
+}
+@media(max-width:700px){
+ .hero-persian-letters span{font-size:clamp(2.8rem,12vw,4.2rem);color:rgba(239,211,166,.32)}
+ .hero-persian-letters span:nth-child(5),.hero-persian-letters span:nth-child(8){display:none}
+}
+@media(prefers-reduced-motion:reduce){.hero-persian-letters span{animation:none;opacity:.3}}
 </style>
 </head>
 <body>
@@ -1830,6 +1857,7 @@ footer:before{
 
 <header class="hero">
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
+  <div class="hero-persian-letters" aria-hidden="true"><span>ع</span><span>ض</span><span>ق</span><span>ن</span><span>ل</span><span>م</span><span>ر</span><span>ك</span></div>
   <div class="hero-inner">
     <div class="kicker">مَعْرِضٌ تَوْعَوِيٌّ • اِحْتِفَاءً بِهُوِيَّتِنَا</div>
     <h1>الْيَوْمُ الْعَالَمِيُّ لِلُّغَةِ الْعَرَبِيَّةِ</h1>
