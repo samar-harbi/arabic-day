@@ -1105,49 +1105,52 @@ footer .big {
   .hero .identity { font-size: .78rem !important; }
 }
 
-/* Mobile-safe Arabic typography: prioritize correct connected words until Diwani is Safari-compatible */
+/* Persian Nastaliq calligraphy for the hero headings */
 .hero h1,
 .hero .hero-mark,
 footer .big {
-  font-family: "Amiri", "Noto Naskh Arabic", serif !important;
+  font-family: "Noto Nastaliq Urdu", "Amiri", serif !important;
   font-style: normal !important;
-  font-weight: 400 !important;
+  font-weight: 500 !important;
   font-synthesis: none !important;
   letter-spacing: 0 !important;
   direction: rtl;
   unicode-bidi: plaintext;
   font-kerning: normal;
-  font-variant-ligatures: normal;
   font-feature-settings: normal;
 }
 .hero h1 {
-  font-size: clamp(2.4rem, 6vw, 4.1rem);
-  line-height: 1.6;
+  font-size: clamp(2.5rem, 5.8vw, 4rem);
+  line-height: 2.05;
+  padding-block: .12em .22em;
 }
 .hero .hero-mark {
-  font-size: clamp(2rem, 4.5vw, 3rem);
-  line-height: 1.7;
+  font-size: clamp(2rem, 4.2vw, 2.8rem);
+  line-height: 2.1;
+  padding-block: .12em .2em;
 }
 @media (max-width: 700px) {
   .hero h1 {
-    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
-    font-size: clamp(2rem, 7.2vw, 2.65rem) !important;
-    line-height: 1.7 !important;
-    margin: 18px auto 20px !important;
-    padding: 0 6px 8px !important;
+    font-family: "Noto Nastaliq Urdu", "Amiri", serif !important;
+    font-size: clamp(1.8rem, 6.5vw, 2.35rem) !important;
+    line-height: 2.15 !important;
+    margin: 12px auto 18px !important;
+    padding: .18em 4px .35em !important;
     text-align: center;
     text-wrap: balance;
   }
   .hero .hero-mark {
-    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
-    font-size: clamp(1.85rem, 6.5vw, 2.25rem) !important;
-    line-height: 1.8 !important;
-    margin: 18px auto 22px !important;
+    font-family: "Noto Nastaliq Urdu", "Amiri", serif !important;
+    font-size: clamp(1.65rem, 5.8vw, 2.05rem) !important;
+    line-height: 2.2 !important;
+    margin: 10px auto 18px !important;
+    padding: .12em 0 .3em;
   }
   footer .big {
-    font-family: "Amiri", "Noto Naskh Arabic", serif !important;
-    font-size: clamp(1.95rem, 6.8vw, 2.5rem) !important;
-    line-height: 1.8 !important;
+    font-family: "Noto Nastaliq Urdu", "Amiri", serif !important;
+    font-size: clamp(1.8rem, 6.3vw, 2.25rem) !important;
+    line-height: 2.15 !important;
+    padding-block: .15em .3em;
   }
 }
 
