@@ -1877,6 +1877,11 @@ footer:before{
 .footer-persian-letters span:nth-child(6){top:38%;left:42%;animation-delay:9s}
 .footer-persian-letters span:nth-child(7){top:8%;right:70%;animation-delay:10.8s}
 .footer-persian-letters span:nth-child(8){top:72%;left:70%;animation-delay:12.6s}
+/* Remove only the circled decorative letters from the footer */
+.footer-persian-letters span:nth-child(5),
+.footer-persian-letters span:nth-child(6),
+.footer-persian-letters span:nth-child(8){display:none!important}
+
 footer#contact{position:relative;isolation:isolate;overflow:hidden}
 footer#contact>.big,footer#contact>p{position:relative;z-index:2}
 @keyframes footerPersianFloat{
