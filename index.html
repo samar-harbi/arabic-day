@@ -1759,13 +1759,48 @@ footer:before{
 }
 #sections .cards>.story:after{color:rgba(240,216,174,.12)!important}
 
+
+/* Replace floating slogans with individually hand-written Persian-style letters */
+.ambient-diwan,.living-calligraphy{display:none!important}
+.persian-letters{
+  position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;
+  opacity:.22;mix-blend-mode:multiply;
+}
+.persian-letters span{
+  position:absolute;display:block;white-space:nowrap;
+  font-family:"Gulzar","Noto Nastaliq Urdu",serif!important;
+  font-size:clamp(5rem,11vw,9rem);font-weight:400;line-height:1;
+  color:#80572f;text-shadow:0 2px 2px rgba(72,43,20,.16),0 0 16px rgba(198,163,107,.18);
+  opacity:0;clip-path:inset(0 0 0 100%);
+  animation:persianLetterWrite 18s ease-in-out infinite;
+}
+.persian-letters span:nth-child(1){top:7%;right:5%;animation-delay:0s}
+.persian-letters span:nth-child(2){top:24%;left:6%;animation-delay:2.2s}
+.persian-letters span:nth-child(3){top:42%;right:8%;animation-delay:4.4s}
+.persian-letters span:nth-child(4){top:61%;left:5%;animation-delay:6.6s}
+.persian-letters span:nth-child(5){top:78%;right:7%;animation-delay:8.8s}
+.persian-letters span:nth-child(6){top:13%;left:43%;animation-delay:11s}
+.persian-letters span:nth-child(7){top:48%;left:42%;animation-delay:13.2s}
+.persian-letters span:nth-child(8){top:84%;left:42%;animation-delay:15.4s}
+@keyframes persianLetterWrite{
+  0%{opacity:0;clip-path:inset(0 0 0 100%);transform:translateY(12px) rotate(-5deg)}
+  12%,52%{opacity:.9;clip-path:inset(0);transform:translateY(0) rotate(0)}
+  72%{opacity:.45;clip-path:inset(0);transform:translateY(-9px) rotate(2deg)}
+  100%{opacity:0;clip-path:inset(0 100% 0 0);transform:translateY(-22px) rotate(4deg)}
+}
+@media(max-width:600px){
+ .persian-letters{opacity:.16}
+ .persian-letters span{font-size:clamp(3.8rem,17vw,5.4rem)}
+ .persian-letters span:nth-child(6),.persian-letters span:nth-child(8){display:none}
+}
+@media(prefers-reduced-motion:reduce){.persian-letters span{animation:none;opacity:.2;clip-path:none}}
+
 </style>
 </head>
 <body>
-<div class="ambient-diwan" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>العلم نور</span><span>حروفنا هويتنا</span><span>اقرأ وارتقِ</span><span>لغتي حياة</span></div>
+<div class="persian-letters" aria-hidden="true"><span>ع</span><span>ض</span><span>ق</span><span>ن</span><span>ل</span><span>م</span><span>ر</span><span>ك</span></div>
 
 <header class="hero">
-  <div class="living-calligraphy" aria-hidden="true"><span>لغة الضاد</span><span>جمال الحروف</span><span>اقرأ</span><span>العلم نور</span><span>حروفنا هويتنا</span></div>
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
   <div class="hero-inner">
     <div class="kicker">مَعْرِضٌ تَوْعَوِيٌّ • اِحْتِفَاءً بِهُوِيَّتِنَا</div>
