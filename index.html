@@ -1336,6 +1336,54 @@ footer .big {
   }
 }
 
+
+/* Mobile-only finishing: Ruqah titles, handwritten floating calligraphy, living backdrop */
+@media (max-width:700px) {
+  .hero {
+    background-size: 180% 180% !important;
+    animation: mobileHeroBreath 16s ease-in-out infinite alternate !important;
+  }
+  .hero h1,
+  .hero .hero-mark {
+    font-family: "Aref Ruqaa", serif !important;
+    font-weight: 700 !important;
+    font-synthesis: none !important;
+    text-wrap: balance;
+  }
+  .hero .living-calligraphy {
+    opacity: .22 !important;
+    mix-blend-mode: screen !important;
+  }
+  .hero .living-calligraphy span {
+    display: block !important;
+    width: max-content;
+    max-width: 90vw !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    clip-path: inset(0 100% 0 0);
+    animation: mobileHandwrite 8s ease-in-out infinite !important;
+    text-shadow: 0 0 10px rgba(234,212,167,.22) !important;
+  }
+  .hero .living-calligraphy span:nth-child(1) { animation-delay: 0s !important; }
+  .hero .living-calligraphy span:nth-child(2) { animation-delay: 1.2s !important; }
+  .hero .living-calligraphy span:nth-child(3) { animation-delay: 2.4s !important; }
+  .hero .living-calligraphy span:nth-child(4) { animation-delay: 3.6s !important; }
+  .hero .living-calligraphy span:nth-child(5) { animation-delay: 4.8s !important; }
+}
+@keyframes mobileHandwrite {
+  0% { clip-path: inset(0 100% 0 0); opacity: .05; transform: translateX(8px); }
+  12%, 68% { clip-path: inset(0 0 0 0); opacity: .9; transform: translateX(0); }
+  88%, 100% { clip-path: inset(0 0 0 0); opacity: .12; transform: translateX(-5px); }
+}
+@keyframes mobileHeroBreath {
+  0% { background-position: 45% 35%; }
+  100% { background-position: 55% 65%; }
+}
+@media (max-width:700px) and (prefers-reduced-motion: reduce) {
+  .hero { animation: none !important; }
+  .hero .living-calligraphy span { animation: none !important; clip-path: none !important; opacity: .45 !important; }
+}
+
 </style>
 </head>
 <body>
