@@ -1406,6 +1406,81 @@ footer .big {
   }
 }
 
+
+/* Mobile-only: oversized Thuluth calligraphy, written right-to-left and gently floating */
+@media screen and (max-width:700px) {
+  .hero .living-calligraphy {
+    position:absolute !important;
+    inset:0 !important;
+    z-index:1 !important;
+    display:block !important;
+    overflow:hidden !important;
+    opacity:1 !important;
+    mix-blend-mode:screen !important;
+    pointer-events:none !important;
+  }
+  .hero .living-calligraphy span {
+    position:absolute !important;
+    display:block !important;
+    width:max-content !important;
+    max-width:94vw !important;
+    overflow:visible !important;
+    white-space:nowrap !important;
+    direction:rtl !important;
+    font-family:"LaylaThuluthRegular","LaylaThuluth","Diwani Letter",serif !important;
+    font-size:clamp(4.2rem,17vw,7.4rem) !important;
+    font-weight:400 !important;
+    line-height:1.65 !important;
+    color:rgba(239,211,164,.48) !important;
+    text-shadow:0 2px 10px rgba(235,205,153,.25),0 0 22px rgba(235,205,153,.14) !important;
+    clip-path:inset(0 100% 0 0);
+    -webkit-clip-path:inset(0 100% 0 0);
+    animation:mobileThuluthPen 13s ease-in-out infinite !important;
+  }
+  .hero .living-calligraphy span:nth-child(1){top:5% !important;right:-5% !important;left:auto !important;animation-delay:0s !important}
+  .hero .living-calligraphy span:nth-child(2){top:24% !important;left:-8% !important;right:auto !important;animation-delay:2.2s !important}
+  .hero .living-calligraphy span:nth-child(3){top:43% !important;right:-7% !important;left:auto !important;animation-delay:4.4s !important}
+  .hero .living-calligraphy span:nth-child(4){top:63% !important;left:-6% !important;right:auto !important;animation-delay:6.6s !important}
+  .hero .living-calligraphy span:nth-child(5){top:81% !important;right:-9% !important;left:auto !important;animation-delay:8.8s !important}
+  .hero .living-calligraphy span:nth-child(n+6){display:none !important}
+  .hero .hero-inner{z-index:2 !important}
+}
+@keyframes mobileThuluthPen {
+  0%,4% {
+    clip-path:inset(0 100% 0 0);
+    -webkit-clip-path:inset(0 100% 0 0);
+    opacity:0;
+    transform:translate3d(0,14px,0) rotate(-2deg);
+  }
+  10% {opacity:.82}
+  38% {
+    clip-path:inset(0 0 0 0);
+    -webkit-clip-path:inset(0 0 0 0);
+    opacity:.82;
+    transform:translate3d(0,0,0) rotate(0deg);
+  }
+  72% {
+    clip-path:inset(0 0 0 0);
+    -webkit-clip-path:inset(0 0 0 0);
+    opacity:.48;
+    transform:translate3d(0,-13px,0) rotate(2deg);
+  }
+  96%,100% {
+    clip-path:inset(0 0 0 0);
+    -webkit-clip-path:inset(0 0 0 0);
+    opacity:0;
+    transform:translate3d(0,-22px,0) rotate(1deg);
+  }
+}
+@media screen and (max-width:700px) and (prefers-reduced-motion:reduce) {
+  .hero .living-calligraphy span {
+    animation:none !important;
+    clip-path:none !important;
+    -webkit-clip-path:none !important;
+    opacity:.38 !important;
+  }
+}
+
 </style>
 </head>
 <body>
