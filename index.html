@@ -855,11 +855,10 @@ footer .big { line-height: 1.65; }
 
 
 
-/* Real UKIJ Diwani Tom webfont from its published WOFF2 file */
+/* Actual Arabic Diwani Jali webfont; served directly to mobile browsers */
 @font-face {
-  font-family: "UKIJDiwaniLocal";
-  src: url("https://db.onlinewebfonts.com/t/c82d6fda5bcbb72aa0babbcac39b3602.woff2") format("woff2"),
-       url("https://db.onlinewebfonts.com/t/c82d6fda5bcbb72aa0babbcac39b3602.woff") format("woff");
+  font-family: "ArabicDiwaniJali";
+  src: url("https://rtlfonts.com/fonts/diwani/Diwani_rtlfonts.com.woff2?v=20261221") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -966,11 +965,11 @@ footer .big,
 }
 
 
-/* Final font override: use the verified UKIJ Diwani Tom WOFF2 face on every device */
+/* Final mobile/desktop font: true Diwani Jali, including Arabic ض glyph */
 .hero h1,
 .hero .hero-mark,
 footer .big {
-  font-family: "UKIJDiwaniLocal" !important;
+  font-family: "ArabicDiwaniJali" !important;
   font-style: normal !important;
   font-weight: 400 !important;
   font-synthesis: none !important;
@@ -980,19 +979,19 @@ footer .big {
 .hero .hero-mark { font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.7; }
 @media (max-width: 700px) {
   .hero h1 {
-    font-family: "UKIJDiwaniLocal" !important;
+    font-family: "ArabicDiwaniJali" !important;
     font-size: clamp(2rem, 7.4vw, 2.8rem) !important;
     line-height: 1.65 !important;
     white-space: normal !important;
     max-width: 100% !important;
   }
   .hero .hero-mark {
-    font-family: "UKIJDiwaniLocal" !important;
+    font-family: "ArabicDiwaniJali" !important;
     font-size: clamp(1.8rem, 6vw, 2.25rem) !important;
     line-height: 1.7 !important;
   }
   footer .big {
-    font-family: "UKIJDiwaniLocal" !important;
+    font-family: "ArabicDiwaniJali" !important;
     font-size: clamp(2rem, 7vw, 2.7rem) !important;
     line-height: 1.7 !important;
   }
