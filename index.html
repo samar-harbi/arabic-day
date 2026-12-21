@@ -1227,6 +1227,91 @@ footer .big {
   }
 }
 
+
+/* Final requested typography: ornate Ruqah for display text on desktop and mobile.
+   Keep the floating background letters in Diwani and restore their motion. */
+.hero h1,
+.hero .hero-mark,
+footer .big {
+  font-family: "Aref Ruqaa", serif !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-synthesis: none !important;
+  direction: rtl !important;
+  unicode-bidi: plaintext !important;
+  letter-spacing: 0 !important;
+  text-align: center !important;
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 7.2vw, 5.4rem) !important;
+  line-height: 1.9 !important;
+  white-space: normal !important;
+  margin: 16px auto 22px !important;
+  padding: .12em 8px .34em !important;
+  overflow: visible !important;
+}
+.hero .hero-mark {
+  font-size: clamp(2.2rem, 5.5vw, 3.4rem) !important;
+  line-height: 1.9 !important;
+}
+footer .big {
+  font-size: clamp(2rem, 5.5vw, 3.5rem) !important;
+  line-height: 1.9 !important;
+  padding: .12em 8px .3em !important;
+}
+/* Restore individual floating Diwani letters over the brown hero */
+.hero .ornament {
+  display: block !important;
+  z-index: 1 !important;
+  color: rgba(235,211,174,.23) !important;
+  font-family: "UKIJ Diwani Tom", "Diwani Letter", serif !important;
+  font-weight: 400 !important;
+  animation: ornamentFloat 13s ease-in-out infinite alternate !important;
+}
+.hero .living-calligraphy {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  opacity: .2 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+.hero .living-calligraphy span {
+  display: block !important;
+  font-family: "UKIJ Diwani Tom", "Diwani Letter", serif !important;
+  font-weight: 400 !important;
+  color: #e7cda1 !important;
+  font-size: clamp(2.5rem, 6.5vw, 5.2rem) !important;
+  line-height: 1.8 !important;
+  white-space: nowrap !important;
+  animation: diwaniFloat 18s ease-in-out infinite alternate !important;
+}
+.hero .living-calligraphy span:nth-child(1) { top: 8% !important; right: 5% !important; left: auto !important; }
+.hero .living-calligraphy span:nth-child(2) { top: 26% !important; left: 4% !important; right: auto !important; }
+.hero .living-calligraphy span:nth-child(3) { top: 46% !important; right: 7% !important; left: auto !important; }
+.hero .living-calligraphy span:nth-child(4) { top: 67% !important; left: 8% !important; right: auto !important; }
+.hero .living-calligraphy span:nth-child(5) { top: 84% !important; right: 4% !important; left: auto !important; }
+.hero .living-calligraphy span:nth-child(n+6) { display: none !important; }
+.hero .hero-inner { z-index: 2 !important; }
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: clamp(2rem, 7.7vw, 3rem) !important;
+    line-height: 2 !important;
+    white-space: normal !important;
+    padding: .14em 5px .38em !important;
+  }
+  .hero .hero-mark {
+    font-size: clamp(1.95rem, 7.2vw, 2.65rem) !important;
+  }
+  footer .big {
+    font-size: clamp(1.8rem, 6.6vw, 2.55rem) !important;
+  }
+  .hero .ornament { font-size: clamp(2.8rem, 9vw, 4.3rem) !important; }
+  .hero .living-calligraphy { opacity: .15 !important; }
+  .hero .living-calligraphy span { font-size: clamp(2rem, 7vw, 3rem) !important; }
+}
+
 </style>
 </head>
 <body>
@@ -1235,8 +1320,8 @@ footer .big {
   <div class="ornament one" aria-hidden="true">ا</div><div class="ornament two" aria-hidden="true">ب</div><div class="ornament one" aria-hidden="true">ج</div><div class="ornament two" aria-hidden="true">ح</div><div class="ornament one" aria-hidden="true">د</div><div class="ornament two" aria-hidden="true">ر</div><div class="ornament one" aria-hidden="true">س</div><div class="ornament two" aria-hidden="true">ش</div><div class="ornament one" aria-hidden="true">ص</div><div class="ornament two" aria-hidden="true">ط</div><div class="ornament one" aria-hidden="true">ع</div><div class="ornament two" aria-hidden="true">ف</div>
   <div class="hero-inner">
     <div class="kicker">مَعْرِضٌ تَوْعَوِيٌّ • اِحْتِفَاءً بِهُوِيَّتِنَا</div>
-    <h1>اليوم العالمي للغة العربية</h1>
-    <div class="hero-mark">لغةُ الضاد</div>
+    <h1>الْيَوْمُ الْعَالَمِيُّ لِلُّغَةِ الْعَرَبِيَّةِ</h1>
+    <div class="hero-mark">لُغَةُ الضَّادِ</div>
     
     <p class="intro">رحلة توعوية تحتفي بجمال العربية، وتسلّط الضوء على بعض التحديات التي قد تواجه المتعلمين في القراءة والكتابة، وتؤكد أن اختلاف طرق التعلّم لا ينتقص من القدرة ولا من الطموح.</p>
     <a class="cta" href="#sections">اكتشفوا أركان المعرض</a>
@@ -1346,7 +1431,7 @@ footer .big {
 
 </section>
 </main>
-<footer id="contact"><div class="big">لغةٌ تُلهم… وحروفٌ تجمعنا</div><p>إعداد وتنفيذ: <strong>سمر محمد حربي</strong> — معلمة صعوبات التعلّم</p><p>الابتدائية الثالثة بأبو عريش | مديرة المدرسة: رقية الحدادي</p><p style="font-size:.82rem;color:#c8b49a;margin-top:18px">اليوم العالمي للغة العربية</p></footer>
+<footer id="contact"><div class="big">لُغَةٌ تُلْهِمُ… وَحُرُوفٌ تَجْمَعُنَا</div><p>إعداد وتنفيذ: <strong>سمر محمد حربي</strong> — معلمة صعوبات التعلّم</p><p>الابتدائية الثالثة بأبو عريش | مديرة المدرسة: رقية الحدادي</p><p style="font-size:.82rem;color:#c8b49a;margin-top:18px">اليوم العالمي للغة العربية</p></footer>
 <script>
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);} });
