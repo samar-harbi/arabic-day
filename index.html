@@ -1481,6 +1481,66 @@ footer .big {
   }
 }
 
+
+/* Living Arabic atmosphere: all decorative floating letters use Thuluth */
+.hero .living-calligraphy span,
+.hero .ornament,
+.hero .arabic-wall span,
+.hero .card:after {
+  font-family:"LaylaThuluthRegular","LaylaThuluth",serif!important;
+  font-style:normal!important;
+  font-weight:400!important;
+  font-synthesis:none!important;
+}
+.hero .living-calligraphy{opacity:.3!important}
+.hero .living-calligraphy span{
+  color:#f0d9ad!important;
+  text-shadow:0 0 10px rgba(242,211,151,.25),0 0 24px rgba(242,211,151,.18),0 2px 3px rgba(20,10,5,.18)!important;
+  animation:thuluthDrift 22s ease-in-out infinite alternate,thuluthGlow 5.5s ease-in-out infinite!important;
+}
+.hero .living-calligraphy span:nth-child(2n){animation-delay:-4s,-2s!important}
+.hero .living-calligraphy span:nth-child(3n){animation-delay:-8s,-3s!important}
+.hero .ornament{
+  color:rgba(240,216,174,.22)!important;
+  text-shadow:0 0 18px rgba(239,207,147,.22)!important;
+  animation:ornamentFloat 16s ease-in-out infinite alternate,ornamentShine 7s ease-in-out infinite!important;
+}
+.hero{
+  overflow:hidden;
+  background-image:radial-gradient(ellipse at 18% 22%,rgba(221,183,119,.13),transparent 38%),radial-gradient(ellipse at 83% 78%,rgba(239,215,174,.10),transparent 34%),linear-gradient(135deg,#38231e 0%,#4b3027 48%,#35201c 100%)!important;
+  background-size:140% 140%;
+  animation:heroBreath 20s ease-in-out infinite alternate;
+}
+.hero:before{
+  content:"";position:absolute;inset:-35%;z-index:0;pointer-events:none;
+  background:repeating-linear-gradient(118deg,transparent 0 120px,rgba(245,220,174,.045) 122px,transparent 125px 245px);
+  transform:translateX(-35%) rotate(8deg);
+  animation:goldSweep 24s linear infinite;
+}
+.hero:after{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(circle at 22% 28%,rgba(255,235,190,.20) 0 1px,transparent 2px),radial-gradient(circle at 78% 38%,rgba(255,235,190,.18) 0 1px,transparent 2px),radial-gradient(circle at 58% 82%,rgba(255,235,190,.16) 0 1px,transparent 2px);
+  background-size:190px 170px,230px 210px,270px 240px;
+  animation:sparkleDrift 18s linear infinite;
+}
+.hero .living-calligraphy,.hero .ornament{z-index:1!important}
+.hero .hero-inner{z-index:3!important}
+@keyframes thuluthDrift{0%{transform:translate3d(0,8px,0) rotate(-4deg)}50%{transform:translate3d(10px,-13px,0) rotate(1deg)}100%{transform:translate3d(-8px,5px,0) rotate(4deg)}}
+@keyframes thuluthGlow{0%,100%{filter:brightness(.88);opacity:.2}50%{filter:brightness(1.35);opacity:.48}}
+@keyframes ornamentFloat{from{transform:translate3d(0,10px,0) rotate(-7deg)}to{transform:translate3d(0,-18px,0) rotate(7deg)}}
+@keyframes ornamentShine{0%,100%{filter:brightness(.8)}50%{filter:brightness(1.5)}}
+@keyframes heroBreath{from{background-position:0% 20%}to{background-position:100% 80%}}
+@keyframes goldSweep{0%{transform:translateX(-45%) rotate(8deg);opacity:.25}50%{opacity:.65}100%{transform:translateX(45%) rotate(8deg);opacity:.25}}
+@keyframes sparkleDrift{from{transform:translate3d(-12px,0,0);opacity:.5}to{transform:translate3d(16px,-18px,0);opacity:1}}
+.card{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease,border-color .45s ease}
+.card summary{transition:color .3s ease}
+.card[open]{box-shadow:0 18px 44px rgba(73,43,29,.14);border-color:rgba(198,163,107,.65)}
+.card[open] .detail{animation:detailReveal .45s ease both}
+@keyframes detailReveal{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+ .hero,.hero:before,.hero:after,.hero .living-calligraphy span,.hero .ornament,.card[open] .detail{animation:none!important}
+}
+
 </style>
 </head>
 <body>
@@ -1605,15 +1665,15 @@ const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);} });
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+document.querySelectorAll('#sections .cards details.card').forEach(current => {
+  current.addEventListener('toggle', () => {
+    if (!current.open) return;
+    document.querySelectorAll('#sections .cards details.card[open]').forEach(other => {
+      if (other !== current) other.open = false;
+    });
+  });
+});
+
 </script>
-</body></html>
-
-
-/* Final override: floating lettering on the brown hero uses Diwani Jali */
-.hero .living-calligraphy span {
-  font-family: "DiwaniJaliFinal", "DiwaniJaliWeb", serif !important;
-  font-style: normal !important;
-  font-weight: 400 !important;
-  font-synthesis: none !important;
-}
 </body></html>
