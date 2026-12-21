@@ -1635,6 +1635,106 @@ footer:before{
  .section h2,.section-head .eyebrow,footer:before{animation:none!important}
 }
 
+
+/* One unified Diwani identity for every decorative Arabic letter */
+.hero .living-calligraphy span,
+.hero .ornament,
+.ambient-diwan span,
+.card:after,
+.calligraphy-band,
+.font-sample.diwani b{
+  font-family:"DiwaniHand","DiwaniJaliFinal","DiwaniJaliWeb","Diwani Letter",serif!important;
+  font-style:normal!important;font-weight:400!important;font-synthesis:none!important;
+}
+/* Floating calligraphy stays visible across every section, not only the hero */
+.ambient-diwan{
+  position:fixed!important;inset:0!important;z-index:6!important;
+  display:block!important;overflow:hidden!important;pointer-events:none!important;
+  opacity:.16!important;mix-blend-mode:multiply!important;
+}
+.ambient-diwan span{
+  color:#9a6d37!important;
+  text-shadow:0 0 12px rgba(198,163,107,.4),0 0 26px rgba(220,188,130,.25)!important;
+  animation:diwanHandWrite 21s ease-in-out infinite,diwanGoldPulse 6s ease-in-out infinite!important;
+}
+.hero .living-calligraphy span{
+  font-family:"DiwaniHand","DiwaniJaliFinal","DiwaniJaliWeb",serif!important;
+  animation:diwanHandWrite 21s ease-in-out infinite,diwanGoldPulse 6s ease-in-out infinite!important;
+}
+.hero .ornament{font-family:"DiwaniHand","DiwaniJaliFinal",serif!important}
+.card:after{font-family:"DiwaniHand","DiwaniJaliFinal",serif!important}
+@keyframes diwanGoldPulse{0%,100%{filter:brightness(.88)}50%{filter:brightness(1.45)}}
+/* A handwritten reveal: the Diwani phrase appears as if traced by a pen */
+@keyframes diwanHandWrite{
+  0%{clip-path:inset(0 100% 0 0);opacity:0;transform:translate3d(0,12px,0) rotate(-4deg)}
+  13%{clip-path:inset(0 0 0 0);opacity:.8}
+  43%{clip-path:inset(0 0 0 0);opacity:.55;transform:translate3d(12px,-10px,0) rotate(1deg)}
+  78%{clip-path:inset(0 0 0 0);opacity:.72;transform:translate3d(-9px,7px,0) rotate(-2deg)}
+  100%{clip-path:inset(0 0 0 100%);opacity:0;transform:translate3d(-14px,-9px,0) rotate(3deg)}
+}
+/* Motion and soft light throughout the beige pages, cards, photos and footer */
+body{
+  background:linear-gradient(125deg,#fbf6ed,#f0e4d2 35%,#fffaf2 68%,#eee0cb)!important;
+  background-size:260% 260%!important;
+  animation:pageBreath 30s ease-in-out infinite alternate!important;
+}
+body:after{
+  content:"";position:fixed;inset:0;z-index:5;pointer-events:none;opacity:.32;
+  background:radial-gradient(circle at 13% 24%,rgba(255,255,255,.9) 0 1px,transparent 2px),
+  radial-gradient(circle at 78% 61%,rgba(206,169,108,.42) 0 1.5px,transparent 3px),
+  radial-gradient(circle at 48% 88%,rgba(255,255,255,.8) 0 1px,transparent 2px);
+  background-size:170px 190px,230px 210px,290px 260px;
+  animation:pageSparkle 22s linear infinite;
+}
+nav{z-index:40!important}
+.hero,.section,footer{position:relative}
+.hero{z-index:2}
+.section,footer{z-index:2;isolation:isolate}
+.section:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 12% 28%,rgba(207,171,111,.15),transparent 36%),
+  radial-gradient(ellipse at 88% 76%,rgba(255,255,255,.55),transparent 38%);
+  animation:sectionGlow 15s ease-in-out infinite alternate;
+}
+.card,.story-person,.letter-group,.spelling-example,.font-sample,.note{
+  position:relative;overflow:hidden;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s ease,border-color .5s ease;
+}
+.card:before,.story-person:before,.letter-group:before,.spelling-example:before,
+.font-sample:before,.note:before{
+  content:"";position:absolute;inset:-100% -45%;z-index:0;pointer-events:none;
+  background:linear-gradient(112deg,transparent 43%,rgba(255,255,255,.55) 49%,rgba(226,194,139,.2) 51%,transparent 58%);
+  transform:translateX(-70%) rotate(8deg);animation:universalShimmer 15s ease-in-out infinite;
+}
+.card>* ,.story-person>* ,.letter-group>* ,.spelling-example>* ,.font-sample>* ,.note>*{position:relative;z-index:1}
+.card:hover,.story-person:hover,.letter-group:hover,.spelling-example:hover,.font-sample:hover{
+  transform:translateY(-5px);box-shadow:0 18px 38px rgba(89,57,35,.15);
+}
+.story-photo{
+  transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s ease,box-shadow .8s ease!important;
+  box-shadow:0 8px 24px rgba(69,42,26,.16);
+}
+.story-photo:hover{transform:scale(1.035);filter:saturate(1.12) brightness(1.04);box-shadow:0 16px 34px rgba(69,42,26,.24)}
+.section h2,.section-head .eyebrow{animation:headingGlow 7s ease-in-out infinite}
+.cta,.navinner a{transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+.cta:hover,.navinner a:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(125,88,49,.16)}
+footer:before{
+  content:"";position:absolute;inset:-50%;pointer-events:none;
+  background:linear-gradient(115deg,transparent 45%,rgba(237,208,155,.16) 50%,transparent 55%);
+  animation:footerShine 16s linear infinite;
+}
+@media(max-width:700px){
+ .ambient-diwan{opacity:.11!important}
+ .ambient-diwan span{font-size:clamp(2.7rem,11vw,4.5rem)!important}
+ .ambient-diwan span:nth-child(6){display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ body,body:after,.ambient-diwan span,.hero .living-calligraphy span,
+ .section:before,.card:before,.story-person:before,.letter-group:before,
+ .spelling-example:before,.font-sample:before,.note:before,footer:before,
+ .story-photo,.section h2,.section-head .eyebrow{animation:none!important;transition:none!important}
+}
+
 </style>
 </head>
 <body>
