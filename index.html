@@ -1191,6 +1191,42 @@ footer .big {
   }
 }
 
+
+/* Mobile typography override: force the loaded ornate Diwani family */
+@media screen and (max-width: 700px) {
+  .hero .hero-inner h1,
+  .hero .hero-inner .hero-mark,
+  footer .big {
+    font-family: "UKIJ Diwani Tom", "DiwaniJaliFinal", "LaylaThuluthRegular", serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-synthesis: none !important;
+    letter-spacing: 0 !important;
+    text-align: center !important;
+    direction: rtl !important;
+    unicode-bidi: plaintext !important;
+  }
+  .hero .hero-inner h1 {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    font-size: clamp(2.25rem, 8.5vw, 3.25rem) !important;
+    line-height: 1.9 !important;
+    margin: 12px auto 18px !important;
+    padding: .22em 8px .45em !important;
+  }
+  .hero .hero-inner .hero-mark {
+    font-size: clamp(2rem, 7vw, 2.75rem) !important;
+    line-height: 1.9 !important;
+    margin: 12px auto 20px !important;
+  }
+  footer .big {
+    font-size: clamp(1.85rem, 6.6vw, 2.5rem) !important;
+    line-height: 1.9 !important;
+  }
+}
+
 </style>
 </head>
 <body>
